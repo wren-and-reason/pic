@@ -1,0 +1,406 @@
+<!doctype html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#FBF5E7">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'">
+<meta name="description" content="Come Along with The Barber Pole and the School Bell. Listen to twelve narrated scenes from PIC Volume 02 and imagine the sounds in each picture.">
+<link rel="icon" href="data:,">
+<title>Come Along · The Barber Pole and the School Bell · Wren &amp; Reason</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#FBF5E7;--card:#FFFCF4;--gold:#8A520F;--deep:#693C08;--sand:#F4E4C3;--ink:#2A2318;--muted:#5E5342;--line:#D8C7A4;--rule:#B89B67;--green:#245633;--warn:#8E2E1A;--ring:#175DA8;--serif:Georgia,"Times New Roman",serif;font-size:100%;background:var(--paper);color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+body{font:1.1875rem/1.48 "Segoe UI",Arial,sans-serif;margin:0 auto;width:min(91%,1000px);padding:0 0 32px}
+[hidden]{display:none!important}
+h1,h2,h3,p,ol{margin:0}
+h1,h2,h3,.brand,.trackNo,.book{font-family:var(--serif);color:var(--deep);font-weight:700;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(2.5rem,5.7vw,4rem);letter-spacing:-.025em}
+h2{font-size:clamp(1.7rem,3.6vw,2.25rem)}
+h3{font-size:1.48rem}
+p{max-width:65ch;text-wrap:pretty}
+button,input,a{font:inherit;color:inherit;touch-action:manipulation;min-height:52px;min-width:52px}
+button,a,input[type=range]{cursor:pointer}
+button{border-radius:12px;border:2px solid var(--gold);background:var(--card);color:var(--deep);font-weight:700;display:inline-flex;align-items:center;justify-content:center;gap:10px;padding:9px 15px;line-height:1.25}
+button:disabled{cursor:default;background:var(--paper);border-color:var(--line);color:var(--muted)}
+a{color:var(--deep);text-underline-offset:4px;text-decoration-thickness:1.5px;display:inline-flex;align-items:center;justify-content:center;font-weight:600}
+:focus-visible{outline:4px solid var(--ring);outline-offset:4px}
+svg{flex:none;display:block;width:26px;height:26px;fill:currentColor}
+header,.brand,.hero,.links,.controls,.labels,.row,.entry,footer,.head{display:flex;align-items:center;gap:12px}
+header,.hero,.labels,.row,footer,.head{justify-content:space-between}
+header{border-bottom:4px double var(--rule);padding:14px 0}
+.brand{font-size:clamp(1.4rem,3.6vw,1.8rem);letter-spacing:-.025em;gap:9px}
+.brand svg{width:48px;height:48px}
+.series,.eyebrow{font-size:1.125rem;color:var(--gold);font-weight:700;line-height:1.32}
+.series{display:flex;align-items:center;gap:8px;text-align:right}
+.series::before{content:'';height:11px;width:11px;border-radius:50%;background:var(--gold);flex:none}
+.hero{padding:24px 0 20px;flex-wrap:wrap}
+.book{font-size:clamp(1.3rem,2.7vw,1.6rem);color:var(--ink);font-weight:400;line-height:1.25;margin-top:4px}
+.links{gap:22px;flex-wrap:wrap}
+.links a{gap:8px}
+.links svg{width:22px;height:22px}
+.panel{background:var(--card);border:1.5px solid var(--line);border-radius:18px;box-shadow:0 3px 0 #e8dabf;padding:clamp(16px,3vw,30px)}
+.player{display:grid;grid-template-columns:minmax(210px,36%) minmax(0,1fr);grid-template-areas:"photo title" "photo audio" "photo cues";align-items:center;gap:14px clamp(22px,3.5vw,38px)}
+.photo{grid-area:photo;position:relative;width:100%;padding:0;border:0;background:transparent}
+.picture{width:100%;display:block;aspect-ratio:17/22;height:auto;border-radius:11px}
+.zoom{position:absolute;bottom:12px;right:12px;display:flex;align-items:center;justify-content:center;width:52px;height:52px;border-radius:50%;color:var(--deep);background:var(--card);box-shadow:0 1px 5px #4120045c}
+.intro{grid-area:title}
+.eyebrow{letter-spacing:.035em}
+.intro h2{margin-top:5px;letter-spacing:-.015em}
+.transport{grid-area:audio}
+.controls{gap:12px}
+.controls button,.entry button{min-height:62px}
+.step{width:62px;flex:none;padding:0}
+.primary{background:var(--gold);color:var(--card);font-weight:700}
+#toggle{flex:1;font-size:1.4rem}
+.timeline{margin-top:6px}
+.labels{font-size:1.125rem;font-variant-numeric:tabular-nums;color:var(--muted)}
+#seek{accent-color:var(--gold);width:100%;height:52px;margin:0;display:block;background:transparent}
+#seek::-webkit-slider-thumb{transform:scale(1.4)}
+#seek::-moz-range-thumb{height:22px;width:22px}
+#status{font-size:1.125rem;color:var(--muted);margin-top:7px}
+#status[data-tone="error"],#error{color:var(--warn);font-weight:700}
+#status[data-tone="good"],.good{color:var(--green);font-weight:700}
+.cues{grid-area:cues;border-top:1px solid var(--line);padding-top:16px}
+.cues h3{display:flex;align-items:center;gap:10px}
+.cues h3 svg{color:var(--gold)}
+#clues{margin:7px 0;color:var(--muted)}
+#question{font-family:var(--serif);font-size:1.38rem;line-height:1.3;font-weight:bold}
+#collection,#bonus,#finish{scroll-margin-top:18px;margin-top:26px}
+#finish{background:#eef3e5;border-color:#a3b397}
+#finish h2{color:var(--green)}
+#finish p,#bonus p{margin-top:7px}
+#finish a{margin-top:5px}
+#bonus{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(300px,1fr);align-items:center;gap:10px 28px}
+#bonus h2{font-size:1.6rem}
+#bonus p{font-size:1.125rem}
+#bonus label{font-weight:bold;color:var(--deep)}
+.entry{margin-top:5px}
+#code{text-align:center;font-size:1.5rem;font-weight:700;letter-spacing:.15em;color:var(--ink);background:white;border:2px solid #846B44;border-radius:12px;min-width:0;height:62px;width:100%;padding:0 8px}
+#code[aria-invalid=true]{border-color:var(--warn)}
+#entryBox{min-width:0}
+#collection{padding-top:5px}
+.head{gap:12px;flex-wrap:wrap}
+#count{color:var(--deep);font-weight:700;font-variant-numeric:tabular-nums;font-size:1.125rem}
+progress{width:100%;height:9px;display:block;margin:14px 0 15px;accent-color:var(--green);border:none;border-radius:8px;background:#E6D9BA}
+progress::-webkit-progress-bar{background:#E6D9BA;border-radius:8px}
+progress::-webkit-progress-value{background:var(--green);border-radius:8px}
+progress::-moz-progress-bar{background:var(--green)}
+#trackList{list-style:none;padding:0;display:grid;gap:10px;margin-top:14px}
+.track{display:grid;grid-template-columns:40px 68px minmax(0,1fr) auto;gap:17px;width:100%;text-align:left;border:2px solid var(--line);padding:10px 19px;align-items:center}
+.trackNo{font-size:1.55rem;color:var(--gold);font-variant-numeric:tabular-nums}
+.track img{display:block;width:68px;height:auto;aspect-ratio:17/22;border-radius:6px}
+.trackTitle{display:block;color:var(--ink);font-size:1.32rem;line-height:1.2}
+.meta,.state{font-size:1.125rem;line-height:1.3}
+.meta{display:block;color:var(--muted);font-weight:400;margin-top:5px}
+.state{color:var(--green);display:flex;align-items:center;gap:7px}
+.state svg{width:21px;height:21px}
+.track[aria-current=true]{border-color:var(--gold);box-shadow:inset 0 0 0 1px var(--gold);background:#FFF5DB}
+.track[data-locked=true] .state{color:var(--deep)}
+.track[data-locked=true] .trackTitle{color:var(--muted)}
+footer{margin-top:24px;padding:18px 0 0;border-top:3px double var(--rule);flex-wrap:wrap;color:var(--muted);font-size:1.125rem}
+footer p{max-width:59ch}
+dialog{border:0;padding:12px;background:var(--card);border-radius:14px;max-width:95vw;max-height:96vh;color:inherit}
+dialog::backdrop{background:#21190edb}
+dialog .row{padding:0 3px 12px}
+dialog h2{font-size:1.3rem}
+dialog img{display:block;max-width:100%;max-height:calc(92vh - 88px);height:auto;width:auto;margin:auto;border-radius:7px}
+@media(hover:hover){button:not(:disabled):hover{background:var(--sand)}.primary:not(:disabled):hover{background:var(--deep)}.photo:hover .zoom{background:var(--sand)}a:hover{text-decoration-thickness:3px}}
+@media(max-width:770px){
+ .hero{display:block;padding:17px 0 7px}
+ .links{justify-content:space-between;margin-top:6px}
+ .player{grid-template-columns:minmax(82px,31%) minmax(0,1fr);grid-template-areas:"photo title" "audio audio" "cues cues";gap:16px}
+ .photo{max-width:150px;justify-self:start}
+ .zoom{width:35px;height:35px;bottom:4px;right:4px}
+ .zoom svg{width:21px;height:21px}
+ #bonus{grid-template-columns:1fr;gap:14px}
+ .entry{max-width:460px}
+ .track{grid-template-columns:34px 60px minmax(0,1fr);grid-template-areas:"num thumb name" "num thumb state";gap:4px 12px;padding:12px}
+ .trackNo{grid-area:num;font-size:1.36rem}
+ .track img{grid-area:thumb;width:60px}
+ .track .description{grid-area:name}
+ .trackTitle{font-size:1.21rem}
+ .state{grid-area:state}
+ .meta{margin-top:3px}
+ .head{gap:6px}
+}
+@media(max-width:520px){
+ body{width:92%}
+ header{padding:12px 0}
+ .brand{font-size:1.35rem;gap:6px}
+ .brand svg{width:37px;height:37px}
+ .series{font-size:1.125rem;letter-spacing:0;gap:5px}
+ .series::before{width:8px;height:8px}
+ .book{font-size:1.32rem}
+ .links{gap:4px 16px}
+ .links a{font-size:1.125rem}
+ .player{gap:16px 13px}
+ .intro h2{font-size:1.52rem}
+ .eyebrow{letter-spacing:0}
+ .controls{gap:9px}
+ .step{width:56px}
+ .track{grid-template-columns:25px 55px minmax(0,1fr);gap:5px 10px;padding:11px}
+ .track img{width:55px}
+ .trackNo{font-size:1.3rem}
+ #question{font-size:1.3rem}
+}
+@media(max-width:374px){
+ header,.links{flex-wrap:wrap}
+ .series::before{display:none}
+ .brand svg{width:32px;height:32px}
+ .links svg{display:none}
+ #toggle,.entry button{padding:8px;gap:6px}
+ .entry{gap:7px}
+ .track{grid-template-columns:50px minmax(0,1fr);grid-template-areas:"thumb name" "num state"}
+ .track img{width:50px}
+ .trackNo{text-align:center}
+}
+@media(max-width:325px){.player{grid-template-columns:1fr;grid-template-areas:"photo" "title" "audio" "cues"}.photo{justify-self:center}.controls{gap:6px}.step{width:52px}.controls #toggle{font-size:1.18rem}.controls .primary svg{display:none}}
+@media(forced-colors:active){.track[aria-current=true]{outline:3px solid Highlight}.track:focus-visible{outline-offset:5px}}
+</style>
+</head>
+<body>
+<svg style="display:none" aria-hidden="true">
+ <symbol id="play" viewBox="0 0 24 24"><path d="M6 3v18l15-9z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+ <symbol id="prevIcon" viewBox="0 0 24 24"><path d="M4 4h3v16H4zm4 8 12-8v16z"/></symbol>
+ <symbol id="nextIcon" viewBox="0 0 24 24"><path d="M17 4h3v16h-3zm-1 8L4 4v16z"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><path fill-rule="evenodd" d="M6 10V7a6 6 0 0 1 12 0v3h2v12H4V10zm2.4 0h7.2V7a3.6 3.6 0 0 0-7.2 0zM11 14h2v4h-2z"/></symbol>
+ <symbol id="tick" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="m4 13 5 5L21 6"/></symbol>
+ <symbol id="waves" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-width="2.5" d="M2 10v4m5-9v14m5-17v20m5-15v10m5-7v4"/></symbol>
+ <symbol id="list" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2.8" d="M1 5h3m3 0h16M1 12h3m3 0h16M1 19h3m3 0h16"/></symbol>
+</svg>
+<header id="top">
+ <div class="brand"><svg viewBox="0 0 60 60" aria-hidden="true"><circle cx="30" cy="30" r="29" fill="#8A520F"/><circle cx="30" cy="30" r="23" fill="none" stroke="#F1DFB6" stroke-width="1.6"/><text x="30" y="40" text-anchor="middle" font-family="Georgia,serif" font-size="28" font-weight="bold" fill="#FBF5E7">W</text><circle cx="30" cy="46" r="1.8" fill="#F0C46A"/></svg>Wren &amp; Reason</div>
+ <p class="series">PIC · Volume 02</p>
+</header>
+<main>
+ <div class="hero">
+  <div><h1>Come Along</h1><p class="book">The Barber Pole and the School Bell</p></div>
+  <nav class="links" aria-label="Audio guide"><a href="#collection"><svg aria-hidden="true"><use href="#list"/></svg>All tracks</a><a href="#bonus" id="bookLink"><svg aria-hidden="true"><use href="#lock"/></svg>Book code</a></nav>
+ </div>
+ <section class="player panel" aria-label="Audio player" id="playerCard">
+  <button class="photo" id="expand" aria-haspopup="dialog" aria-label="Enlarge the picture">
+   <img class="picture" id="scene" src="img/illu_01.jpg" alt="A jack-o’-lantern lights a wooden porch." width="850" height="1100">
+   <span class="zoom"><svg aria-hidden="true" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v8m-4-4h8m1.5 5.5L22 22"/></g></svg></span>
+  </button>
+  <div class="intro">
+   <p class="eyebrow" id="label">Track 01 · Free</p>
+   <h2 id="title">A Lantern on Halloween</h2>
+  </div>
+  <div class="transport">
+   <audio id="player" preload="metadata"></audio>
+   <div class="controls">
+    <button class="step" id="prev" type="button" aria-label="Previous track"><svg aria-hidden="true"><use href="#prevIcon"/></svg></button>
+    <button class="primary" id="toggle" type="button"><svg aria-hidden="true"><use href="#play"/></svg><span>Play</span></button>
+    <button class="step" id="next" type="button" aria-label="Next track"><svg aria-hidden="true"><use href="#nextIcon"/></svg></button>
+   </div>
+   <div class="timeline">
+    <input type="range" id="seek" min="0" max="96" step="1" value="0" aria-label="Playback position">
+    <div class="labels"><span id="elapsed">0:00</span><span id="remaining">1:36 left</span></div>
+   </div>
+   <p role="status" aria-live="polite" aria-atomic="true" id="status">Choose a track and tap Play.</p>
+  </div>
+  <div class="cues">
+   <h3><svg aria-hidden="true"><use href="#waves"/></svg>Sounds to imagine</h3>
+   <p id="clues"></p>
+   <p id="question"></p>
+  </div>
+ </section>
+ <section id="finish" class="panel" aria-labelledby="finished" hidden>
+  <h2 id="finished" tabindex="-1">You’ve heard all 12 scenes.</h2>
+  <p>Which sound would you like to hear again? Pick a favorite below, or leave it here for today.</p>
+  <a href="#collection">Browse the scenes</a>
+ </section>
+ <section id="bonus" class="panel" aria-labelledby="bookTitle">
+  <div><h2 id="bookTitle">Unlock all 12 tracks</h2>
+   <p id="codeNote">Tracks 01 and 02 are free. Find the four-digit code on the “Come Along · Audio Guide” page of your PIC Volume 02 book (page 99).</p>
+   <p id="requested" class="good" aria-live="polite"></p>
+  </div>
+  <div id="entryBox">
+   <label for="code">Book code</label>
+   <div class="entry"><input type="text" id="code" inputmode="numeric" autocomplete="off" spellcheck="false" aria-describedby="codeNote error" enterkeyhint="done">
+    <button type="button" id="unlock" class="primary">Unlock</button>
+   </div>
+   <p id="error" role="alert"></p>
+  </div>
+ </section>
+ <section id="collection" aria-labelledby="listTitle">
+  <div class="head"><h2 id="listTitle">Twelve scenes</h2><p id="count">0 of 12 finished</p></div>
+  <progress max="12" value="0" id="progress" aria-label="Tracks finished"></progress>
+  <p id="guide">Select a picture, then tap Play. Nothing plays automatically.</p>
+  <ol id="trackList" aria-describedby="guide"></ol>
+ </section>
+ <p id="storage" role="status" hidden>Progress is available for this visit only. You can still listen here.</p>
+ <noscript>Turn on JavaScript to use this audio guide.</noscript>
+</main>
+<footer><div><p>Wren &amp; Reason · Eunju Song</p><p>AI-generated narration. The sound clues are invitations to imagine what you might hear in each picture.</p></div><a href="#top">Back to top ↑</a></footer>
+<dialog id="large" aria-labelledby="caption">
+ <div class="row"><h2 id="caption">Scene</h2><button type="button" id="close">Close</button></div>
+ <img id="art" alt="" width="850" height="1100">
+</dialog>
+<script>
+(function(){
+'use strict';
+const tracks=[
+ ['A Lantern on Halloween','A glowing jack-o’-lantern sits beside a rocking chair on a porch at dusk.','Dry cornstalks rustling','A knock at the door','The rocker creaking','What would you hear just before the door opens?'],
+ ['The First Snow Sled','A red sled rests in fresh snow at the foot of a sunny hill.','Boots crunching in snow','Runners gliding downhill','Which part of a sled ride sounds the quietest?'],
+ ['Chalk Dust in the Schoolroom','Sunlight crosses wooden desks and a chalkboard with an eraser on its ledge.','Chalk tapping the board','A school bell ringing','Chairs sliding back','What sound tells you it’s time for recess?'],
+ ['The Empty Playground Swing','An empty swing hangs beside a hopscotch court in the late afternoon.','A chain squeaking','A shoe scuffing the pavement','What rhythm would that swing make?'],
+ ['The Corner Store Bell','A brass bell hangs over the door near glass jars of candy.','The doorbell jingling','A glass lid clinking','A paper bag crackling','Which sound would make you look up from the counter?'],
+ ['The Barber Chair','A red barber chair with a metal footrest faces a mirror and a white sink.','The snip of shears','A low buzz from the clippers','Water splashing into the sink','How would the shop sound between haircuts?'],
+ ['A Train at the Platform','A green train pulls up beside a wooden platform lined with luggage.','A distant whistle','Wheels clicking on the rails','Brakes hissing','Which sound reaches the platform first?'],
+ ['Saturday at the Roller Rink','Brown roller skates sit on a red bench beside a polished rink under a mirror ball.','Wheels humming on wood','A song starting up','How would you tap out a beat for a turn around the rink?'],
+ ['A Sunday Drive','A turquoise station wagon with its tailgate down overlooks a winding river.','A car door closing','A cup filling from a thermos','Wind in the branches','What can you hear once the engine is off?'],
+ ['A Model Airplane in the Making','Two model airplane wings lie on a workbench under a green lamp.','Sandpaper brushing wood','A pencil rolling across the table','What sound might you make as the plane takes off?'],
+ ['An Evening at the Drive In','Cars face an outdoor movie screen at dusk. A speaker hangs on a car window.','A speaker crackling','A bag of popcorn rustling','The first notes of the movie','What might you hear as the screen lights up?'],
+ ['The Library After the Bell','An open book rests under a reading lamp near a card catalog and a sunny window.','A page turning','A little drawer sliding shut','What small sound would carry across this room?']
+];
+const $=id=>document.getElementById(id), audio=$('player'), range=$('seek');
+const pad=n=>String(n).padStart(2,'0'), art=i=>'img/illu_'+pad(i+1)+'.jpg', source=i=>'audio/track_'+pad(i+1)+'.mp3';
+const key='wr-pic-vol02-audio-v1';
+let old={};
+function storageNote(){$('storage').hidden=false;}
+try{old=JSON.parse(localStorage.getItem(key))||{}}catch(e){storageNote()}
+let unlocked=old.unlocked===true, pending=null;
+function open(i){return i<2||unlocked}
+const positions=tracks.map((_,i)=>Number.isFinite(old.pos?.[i])&&old.pos[i]>0&&old.pos[i]<96?old.pos[i]:0);
+const heard=tracks.map((_,i)=>old.heard?.[i]===true&&open(i));
+let index=Number.isInteger(old.index)&&tracks[old.index]&&open(old.index)?old.index:0;
+let ready=false, lastSave=-1, request=0, finishedNow=false;
+function save(){
+ try{localStorage.setItem(key,JSON.stringify({unlocked,index,pos:positions,heard}))}catch(e){storageNote()}
+}
+function tell(message,tone=''){$('status').textContent=message;$('status').dataset.tone=tone}
+const cards=tracks.map((track,i)=>{
+ const li=document.createElement('li'), b=document.createElement('button');
+ b.className='track'; b.type='button'; b.dataset.n=pad(i+1);
+ b.innerHTML='<span class="trackNo">'+pad(i+1)+'</span><img alt="" width="68" height="88" src="'+art(i)+'"><span class="description"><span class="trackTitle"></span><span class="meta"></span></span><span class="state"></span>';
+ b.querySelector('.trackTitle').textContent=track[0];
+ b.addEventListener('click',()=>select(i,true));li.append(b);$('trackList').append(li);return b
+});
+function clock(t){return Math.floor(t/60)+':'+pad(t%60)}
+function timeline(){
+ const end=Number.isFinite(audio.duration)&&ready?audio.duration:96;
+ const now=finishedNow?end:(ready?audio.currentTime:positions[index]);
+ const seconds=Math.min(Math.round(now),Math.round(end)), left=Math.round(end)-seconds;
+ range.max=Math.round(end);range.value=seconds;
+ $('elapsed').textContent=clock(seconds);$('remaining').textContent=clock(left)+' left';
+ range.setAttribute('aria-valuetext',clock(seconds)+' elapsed, '+clock(left)+' left');
+}
+function paint(){
+ const playing=!audio.paused&&!audio.ended;
+ const action=playing?'Pause':finishedNow?'Replay':'Play';
+ $('toggle').querySelector('span').textContent=action;
+ $('toggle').querySelector('use').setAttribute('href',playing?'#pause':'#play');
+ $('toggle').setAttribute('aria-label',action+' track '+pad(index+1)+', '+tracks[index][0]);
+ $('prev').disabled=index===0;$('next').disabled=index===tracks.length-1;
+ $('next').setAttribute('aria-label',open(index+1)?'Next track':'Next track, enter book code');
+ $('bonus').hidden=unlocked;$('bookLink').hidden=unlocked;
+ const done=heard.filter(Boolean).length;
+ $('progress').value=done;$('count').textContent=done+' of 12 finished';
+ $('finish').hidden=done!==12;
+ cards.forEach((b,i)=>{
+  b.dataset.locked=String(!open(i));b.setAttribute('aria-current',String(i===index));
+  const now=i===index&&playing;
+  const word=!open(i)?'Locked':now?'Playing':i===index?'Selected':heard[i]?'Finished':i<2?'Free':'Open';
+  const icon=!open(i)?'lock':now?'waves':i===index?'play':heard[i]?'tick':'';
+  b.querySelector('.state').innerHTML=(icon?'<svg aria-hidden="true"><use href="#'+icon+'"/></svg>':'')+word;
+  b.querySelector('.meta').textContent='Page '+(11+i*4)+' · 1:36'+(heard[i]&&(i===index||now)?' · Finished':'');
+ });
+}
+function remember(){
+ if(ready&&!audio.ended&&!finishedNow&&Number.isFinite(audio.currentTime))positions[index]=Math.min(95.9,audio.currentTime);
+ save()
+}
+function focusPlayer(){
+ $('toggle').focus();$('playerCard').scrollIntoView({block:'start'})
+}
+function select(i,focus=false,initial=false){
+ if(!tracks[i])return;
+ if(!open(i)){
+  audio.pause();pending=i;
+  $('requested').textContent='Enter the code to open track '+pad(i+1)+'.';
+  $('code').focus();$('bonus').scrollIntoView({block:'center'});return
+ }
+ pending=null;$('requested').textContent='';
+ if(i!==index||initial){
+  request++;if(!initial)remember();
+  audio.pause();ready=false;finishedNow=false;index=i;lastSave=-1;
+  audio.src=source(i);
+  const t=tracks[i];$('scene').src=art(i);$('scene').alt=t[1];$('expand').setAttribute('aria-label','Enlarge picture. '+t[1]);
+  $('label').textContent='Track '+pad(i+1)+' · '+(i<2?'Free':'Page '+(11+i*4));
+  $('title').textContent=t[0];$('clues').textContent=t.slice(2,-1).join(' · ');$('question').textContent=t.at(-1);
+  paint();timeline();save();
+  tell(positions[i]>0?'Tap Play to pick up where you left off.':initial&&!unlocked?'Tracks 01 and 02 are free. Tap Play.':'Track '+pad(i+1)+' is ready. Tap Play.');
+ }
+ if(focus)focusPlayer()
+}
+$('prev').onclick=()=>select(index-1);
+$('next').onclick=()=>select(index+1);
+$('toggle').onclick=async()=>{
+ if(!open(index))return;
+ if(!audio.paused){audio.pause();return}
+ if(audio.error){ready=false;audio.load()}
+ if(finishedNow||audio.ended){finishedNow=false;positions[index]=0;audio.currentTime=0;timeline()}
+ const ticket=++request;
+ try{await audio.play()}catch(e){if(ticket===request&&e.name!=='AbortError')tell('Audio is unavailable. Check the connection and tap Play again.','error')}
+};
+audio.onloadedmetadata=()=>{
+ if(!Number.isFinite(audio.duration))return;
+ ready=true;if(positions[index]>0&&!finishedNow)audio.currentTime=Math.min(audio.duration,positions[index]);
+ timeline()
+};
+audio.onplay=()=>{paint();tell('Playing track '+pad(index+1)+'.','good')};
+audio.onpause=()=>{
+ if(ready&&audio.paused&&!audio.ended&&!finishedNow){remember();paint();tell('Paused. Tap Play to continue.')}
+};
+audio.onerror=()=>{paint();tell('This track could not load. Check the connection and tap Play again.','error')};
+audio.ontimeupdate=()=>{
+ if(!ready)return;
+ timeline();
+ const n=Math.floor(audio.currentTime);
+ if(!finishedNow&&n!==lastSave&&!audio.paused){lastSave=n;remember()}
+};
+audio.onended=()=>{
+ if(!ready||!audio.ended)return;
+ const newlyComplete=!heard[index]&&heard.filter(Boolean).length===11;
+ heard[index]=true;positions[index]=0;finishedNow=true;
+ paint();timeline();save();
+ tell('Track '+pad(index+1)+' finished. Replay it or choose another.','good');
+ if(newlyComplete){$('finished').focus();$('finish').scrollIntoView({block:'center'})}
+};
+range.oninput=()=>{
+ const pos=Number(range.value);finishedNow=false;positions[index]=pos;
+ if(ready)audio.currentTime=Math.min(audio.duration,pos);
+ timeline();paint();save();
+ if(audio.paused)tell('Tap Play to listen from here.')
+};
+window.addEventListener('pagehide',remember);
+document.addEventListener('visibilitychange',()=>{if(document.hidden)remember()});
+$('code').oninput=()=>{$('code').removeAttribute('aria-invalid');$('error').textContent=''};
+$('code').onkeydown=e=>{if(e.key==='Enter')$('unlock').click()};
+$('unlock').onclick=()=>{
+ if(unlocked)return;
+ const field=$('code');
+ if(field.value.trim()!=='3024'){
+  field.setAttribute('aria-invalid','true');$('error').textContent='That code doesn’t match. Check page 99 and try again.';field.focus();field.select();return
+ }
+ field.value='';unlocked=true;
+ if(pending!==null)select(pending);
+ paint();save();focusPlayer();
+ tell('All 12 tracks are open. '+(audio.paused?'Tap Play when you’re ready.':'Enjoy the scene.'),'good')
+};
+$('expand').onclick=()=>{
+ $('art').src=art(index);$('art').alt=tracks[index][1];$('caption').textContent=tracks[index][0];
+ $('large').showModal()
+};
+$('close').onclick=()=>$('large').close();
+select(index,false,true);
+})();
+</script>
+</body>
+</html>
