@@ -1,0 +1,1066 @@
+<!doctype html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf5e7">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'; object-src 'none'; connect-src 'none'">
+<meta name="description" content="Listen to twelve postcards from the back roads. Two tracks are free. Your PIC Volume 04 book code opens the rest.">
+<title>Postcards from the Back Roads · Come Along · Audio Guide · Wren &amp; Reason</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#2e251b;--gold:#8a520f;--deep:#673a08;--paper:#fbf5e7;--card:#fffdf8;--cream:#f8e8c9;--rule:#d4be92;--muted:#5a503f;--ok:#285637;--rust:#8e331e;--focus:#185791;--roman:Georgia,'Times New Roman',serif;--sans:'Segoe UI',Arial,sans-serif;font-size:100%;color:var(--ink);background:var(--paper);text-size-adjust:100%;-webkit-text-size-adjust:100%}
+*{box-sizing:border-box}
+body{font:1.1875rem/1.5 var(--sans);margin:auto;padding:0 clamp(12px,3vw,36px);max-width:1120px;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+h1,h2,h3,p,figure,blockquote,ol{margin:0}
+h1,h2,h3{font-family:var(--roman);line-height:1.1;text-wrap:balance}
+h1{font-size:clamp(2rem,4.8vw,3.45rem);letter-spacing:-.03em}
+h2{font-size:clamp(1.66rem,3vw,2.1rem)}
+h3{font-size:1.4rem}
+p{line-height:1.5;text-wrap:pretty}
+button,input,summary{font:inherit;min-height:52px;min-width:52px;color:inherit}
+button,summary{font-weight:700;cursor:pointer;touch-action:manipulation}
+button{display:inline-flex;align-items:center;justify-content:center;background:var(--card);border:2px solid var(--gold);border-radius:10px;color:var(--deep);padding:10px 14px;gap:10px;line-height:1.25}
+button:hover:not(:disabled),summary:hover{background:var(--cream)}
+button:disabled{cursor:default;border-color:var(--rule);background:var(--paper);color:#75654c}
+button.primary{color:white;background:var(--gold)}
+button.primary:hover:not(:disabled){background:var(--deep)}
+:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+[tabindex="-1"]:focus{outline:none}
+button svg,.icon{display:block;width:26px;height:26px;flex:none;fill:currentColor}
+header,footer,.brand,.row,.over,.sectionTitle,.tools,.time,.heading,.minihead{display:flex;align-items:center;gap:12px}
+header,footer,.row,.over,.sectionTitle,.time,.heading,.minihead{justify-content:space-between}
+header,footer,.row,.over,.sectionTitle,.heading,.minihead{flex-wrap:wrap}
+header{border-bottom:3px double var(--rule);padding:13px 0 12px;gap:6px}
+.brand{font:700 clamp(1.25rem,2.8vw,1.75rem)/1.15 var(--roman);letter-spacing:-.035em;gap:8px;color:var(--deep)}
+.brand img{width:48px;height:48px;mix-blend-mode:multiply}
+.series,.label,.eyebrow,.over,.small,.time,footer,.meta,.state{font-size:1.125rem}
+.series,.over,.label,.eyebrow{font-weight:700;color:var(--gold)}
+.series{letter-spacing:.01em}
+.hero{padding:clamp(20px,3vw,33px) 0 clamp(18px,2.3vw,25px)}
+.eyebrow{margin-bottom:6px;letter-spacing:.05em}
+.board{background:var(--card);border:1px solid var(--rule);box-shadow:0 4px 0 #e8dabc;padding:clamp(16px,2.6vw,30px);border-radius:14px}
+.postcard{display:grid;grid-template-columns:minmax(0,41fr) minmax(0,59fr);align-items:center;gap:clamp(20px,3vw,35px)}
+#picture{width:100%;padding:5px;background:white;border:1px solid var(--rule);border-radius:3px;position:relative;box-shadow:0 2px 5px #5e3f1015}
+#picture img{display:block;width:100%;height:clamp(315px,34vw,395px);object-fit:contain}
+.enlarge{position:absolute;bottom:8px;right:8px;display:flex;align-items:center;justify-content:center;border-radius:50%;border:2px solid var(--gold);background:var(--card);width:52px;height:52px}
+#picture:hover .enlarge{background:var(--cream)}
+.over{line-height:1.25;gap:5px 12px}
+.over span:last-child{font-weight:500;color:var(--muted)}
+#title{font-size:clamp(1.75rem,3.2vw,2.4rem);margin:6px 0 19px;color:var(--ink)}
+#trackBody{min-width:0}
+.note{border-top:1px solid var(--rule);padding-top:11px;margin-top:10px}
+.postmark{width:76px;height:35px;color:var(--gold)}
+.greeting{font:clamp(1.33rem,2.3vw,1.62rem)/1.38 var(--roman);color:var(--ink);margin-top:6px;text-wrap:pretty}
+.tools{display:grid;grid-template-columns:60px minmax(0,1fr) 60px;gap:11px}
+.tools button{min-height:60px}
+#toggle{font-size:1.35rem}
+#seek{width:100%;margin:0;display:block;accent-color:var(--gold);cursor:pointer;min-height:52px}
+.time{font-variant-numeric:tabular-nums;color:var(--muted);gap:5px;flex-wrap:wrap;margin-top:-6px}
+#status{color:var(--ok);font-weight:700}
+#status.error,#alert{color:var(--rust);font-weight:700}
+details{margin-top:16px}
+summary{padding:12px 2px 7px;color:var(--deep);min-height:54px}
+#reading{max-width:40em;color:var(--ink);font-size:1.25rem;line-height:1.58;padding:5px 0 10px}
+#reading p+p{margin-top:14px}
+.detailsRow{display:flex;justify-content:space-between;align-items:center;gap:8px 20px;flex-wrap:wrap;border-top:1px solid var(--rule);margin-top:20px;padding-top:3px}
+.detailsRow details{margin-top:0;flex:1 1 240px}
+.detailsRow details[open]{flex-basis:100%}
+#choose,#back{border:none;border-radius:4px;background:none;text-decoration:underline;text-underline-offset:4px;padding-inline:3px}
+#choose:hover,#back:hover{background:var(--cream)}
+#bonus{margin-top:26px;border-left:5px solid var(--gold);display:grid;grid-template-columns:minmax(0,1fr) auto;gap:15px 32px;align-items:center;background:#f6e8cb;padding:20px clamp(15px,2.8vw,26px)}
+#bonus h2{font-size:1.62rem;color:var(--deep);margin-bottom:8px}
+#bonus p+p{margin-top:4px}
+.entry label{font-size:1.125rem;display:block;font-weight:700;margin-bottom:5px}
+#fields{display:flex;gap:10px}
+#code{width:155px;height:60px;text-align:center;font-size:1.45rem;font-weight:700;letter-spacing:.19em;text-indent:.19em;border:2px solid var(--gold);border-radius:9px;background:white}
+#code[aria-invalid="true"]{border-color:var(--rust)}
+#alert:empty,#news:empty{display:none}
+#alert{grid-column:1/-1}
+#news{margin:28px 0;color:var(--ok);font-weight:700}
+.catalog{margin:32px 0}
+.sectionTitle{margin-bottom:12px}
+.sectionTitle h2{color:var(--deep)}
+#count{font-weight:600;font-variant-numeric:tabular-nums}
+#meter{width:100%;height:12px;border:0;appearance:none;display:block;accent-color:var(--gold);background:#e8d8b5;border-radius:8px;overflow:hidden;margin-bottom:16px}
+#meter::-webkit-progress-bar{background:#e8d8b5}
+#meter::-webkit-progress-value{background:var(--gold)}
+#meter::-moz-progress-bar{background:var(--gold)}
+.instructions{margin-bottom:16px}
+#trackList{list-style:none;padding:0;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px}
+.track{height:100%;width:100%;display:grid;grid-template-columns:auto 86px minmax(0,1fr);gap:12px;padding:11px 14px;border:1px solid var(--rule);border-radius:11px;text-align:left;position:relative;font-weight:400}
+.track[aria-current=true]{box-shadow:inset 0 0 0 2px var(--gold);border-color:var(--gold);background:#fff5dc}
+.track img{display:block;width:86px;height:86px;object-fit:contain;background:white;border:1px solid var(--rule);border-radius:4px}
+.num{font:700 1.35rem var(--roman);color:var(--gold)}
+.name{font:700 1.38rem/1.2 var(--roman);color:var(--ink);display:block;margin-bottom:7px}
+.meta{display:flex;align-items:center;flex-wrap:wrap;gap:6px 12px;color:var(--muted);font-variant-numeric:tabular-nums}
+.state{color:var(--ok);font-weight:700;display:inline-flex;align-items:center;gap:5px}
+.state svg{width:19px;height:19px}
+[data-locked=true] .state{color:var(--deep)}
+[data-locked=true] img{filter:saturate(.65)}
+#finish{margin-top:22px;border-top:4px solid var(--gold)}
+#finish p{margin:14px 0}
+#reply{margin:12px 0;padding:14px 18px;border-left:4px solid var(--gold);background:var(--cream)}
+#reply p{font:1.35rem/1.4 var(--roman);margin-top:6px}
+#warning{margin:20px 0;color:var(--rust)}
+footer{border-top:3px double var(--rule);padding:13px 0 24px;color:var(--muted);gap:8px}
+dialog{padding:10px;width:min(92vw,900px);max-width:96vw;max-height:95dvh;background:var(--card);border:1px solid var(--rule);border-radius:8px;color:inherit}
+dialog::backdrop{background:rgba(38,28,16,.75)}
+dialog img{width:100%;height:auto;display:block;max-height:73vh;object-fit:contain;background:white}
+.heading{margin:0 2px 10px}
+.heading h2{font-size:1.45rem;flex:1 1 120px}
+@media(max-width:870px){
+ #bonus{grid-template-columns:1fr}
+ #trackList{grid-template-columns:1fr}
+ .postcard{grid-template-columns:minmax(0,36fr) minmax(0,64fr);gap:20px}
+ .entry{max-width:420px}
+ #code{min-width:64px;flex:1}
+}
+@media(max-width:680px){
+ .postcard{grid-template-columns:1fr;gap:16px}
+ #picture img{height:clamp(190px,56vw,300px)}
+ .hero{padding:16px 0}
+ .brand img{width:38px;height:38px}
+ .eyebrow{margin-bottom:4px;letter-spacing:0}
+ .board{padding:15px}
+ header{padding:10px 0;gap:4px 8px}
+ .detailsRow{margin-top:14px;gap:6px}
+ .detailsRow details{flex:1 1 160px}
+ .detailsRow details[open]{flex-basis:100%}
+ #title{margin:5px 0 14px}
+ .track{grid-template-columns:auto 70px minmax(0,1fr);gap:10px;padding:10px}
+ .track img{width:70px;height:78px}
+ .meta{gap:5px 8px}
+ .name{font-size:1.29rem}
+ .tools{grid-template-columns:55px minmax(0,1fr) 55px;gap:9px}
+ .tools button{min-height:56px;padding:9px}
+ .time{gap:4px 9px}
+ #toggle{font-size:1.3rem}
+ .greeting{line-height:1.4}
+ #bonus{margin-top:23px}
+ .catalog{margin-top:24px}
+ .sectionTitle{gap:7px}
+ #choose{padding-inline:2px}
+}
+@media(max-width:355px){
+ .tools{grid-template-columns:52px minmax(0,1fr) 52px;gap:7px}
+ .tools button{gap:4px;padding:5px}
+ .track{grid-template-columns:auto 56px minmax(0,1fr)}
+ .track img{width:56px;height:72px}
+ #fields{flex-wrap:wrap}
+ #fields>*{flex-grow:1}
+}
+@media(forced-colors:active){.track[aria-current=true]{outline:3px solid Highlight;outline-offset:1px}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+ <symbol id="play" viewBox="0 0 24 24"><path d="M5 3 21 12 5 21Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+ <symbol id="previous" viewBox="0 0 24 24"><path d="M4 3h3v18H4zM8 12 20 3v18z"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="M17 3h3v18h-3zM16 12 4 3v18z"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" fill="none"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6M6.5 10h7M10 6.5v7"/></g></symbol>
+</svg>
+<header id="top">
+ <div class="brand"><img alt="" width="48" height="48" src="data:image/png;base64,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">Wren &amp; Reason</div>
+ <span class="series">PIC · Volume 04</span>
+</header>
+<main>
+ <div class="hero">
+  <p class="eyebrow">Come Along · Audio Guide</p>
+  <h1>Postcards from the Back Roads</h1>
+ </div>
+ <section class="board" id="now" aria-labelledby="title">
+  <div class="postcard">
+   <button type="button" id="picture" aria-haspopup="dialog" aria-label="Enlarge the picture"><img id="art" src="img/illu_01.jpg" alt=""><span class="enlarge"><svg aria-hidden="true"><use href="#zoom"/></svg></span></button>
+   <div id="trackBody">
+    <div class="over"><span id="number"></span><span id="bookPage"></span></div>
+    <h2 id="title" tabindex="-1" aria-live="polite" aria-atomic="true"></h2>
+    
+    <div class="tools">
+     <button id="prev" type="button" aria-label="Previous track" title="Previous track"><svg aria-hidden="true"><use href="#previous"/></svg></button>
+     <button id="toggle" class="primary" type="button"><svg aria-hidden="true"><use id="symbol" href="#play"/></svg><span id="toggleText">Play</span></button>
+     <button id="next" type="button" aria-label="Next track" title="Next track"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+    </div>
+    <input type="range" min="0" max="100" step="0.1" id="seek" value="0" aria-label="Playback position">
+    <div class="time"><span id="elapsed">0:00</span><span id="status" role="status" aria-live="polite">Ready</span><span id="left"></span></div>
+    <div class="note">
+     <div class="minihead">
+      <h3 class="label">On the back</h3>
+      <svg class="postmark" viewBox="0 0 90 40" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+       <circle cx="66" cy="20" r="18"/><circle cx="66" cy="20" r="14"/>
+       <path d="M1 12C15 2 25 22 39 12S60 22 74 12M1 20C15 10 25 30 39 20S60 30 74 20M1 28C15 18 25 38 39 28S60 38 74 28"/>
+      </svg>
+     </div>
+     <blockquote class="greeting" id="greeting"></blockquote>
+    </div>
+   </div>
+  </div>
+  <div id="reply" aria-live="polite" hidden><h3 class="label">A thought to share</h3><p id="prompt"></p></div>
+  <p class="small" style="margin-top:16px">This player uses an English voice on your device. Times are approximate. To read the full message, open Read along.</p>
+  <div class="detailsRow">
+   <details id="transcript"><summary>Read along</summary><div id="reading"></div></details>
+   <button type="button" id="choose">All 12 tracks</button>
+  </div>
+ </section>
+ <section id="finish" class="board" aria-live="polite" hidden>
+  <h2>All twelve postcards</h2>
+  <p>You’ve heard every greeting. Which picture would you send to a friend?</p>
+  <button type="button" id="revisit">Pick a favorite</button>
+ </section>
+ <p id="news" role="status" aria-live="polite"></p>
+ <section id="bonus" aria-labelledby="bonusTitle">
+  <div>
+   <h2 id="bonusTitle">Two free tracks</h2>
+   <p id="offer">Listen to tracks 01 and 02 for free. Use your book code to open all 12.</p>
+   <p id="where">Find the four-digit code on page 99, “Come Along · Audio Guide,” in your PIC Volume 04 book.</p>
+  </div>
+  <div class="entry">
+   <label for="code">Book code</label>
+   <div id="fields">
+    <input id="code" inputmode="numeric" pattern="[0-9]{4}" autocomplete="off" spellcheck="false" aria-describedby="where alert">
+    <button class="primary" id="unlock" type="button">Unlock</button>
+   </div>
+  </div>
+  <p id="alert" role="alert"></p>
+ </section>
+ <section class="catalog" id="catalog" aria-labelledby="listHeading">
+  <div class="sectionTitle"><h2 id="listHeading" tabindex="-1">The postcards</h2><span id="count"></span></div>
+  <progress id="meter" value="0" max="12" aria-labelledby="count"></progress>
+  <p class="instructions">Choose a track and tap Play. Nothing plays automatically.</p>
+  <ol id="trackList"></ol>
+ </section>
+ <p id="warning" role="status" hidden>Progress is available for this visit only. This browser isn’t saving it.</p>
+ <noscript>Turn on JavaScript in your browser to use the audio guide.</noscript>
+</main>
+<footer><span>Wren &amp; Reason · Eunju Song</span><button type="button" id="back">Back to player</button></footer>
+<dialog id="viewer" aria-labelledby="bigTitle"><div class="heading"><h2 id="bigTitle"></h2><button type="button" id="close">Close</button></div><img id="bigArt" alt=""></dialog>
+<script>
+(() => {
+'use strict';
+const tracks=[
+ {
+  "title": "The Red Flag Is Up",
+  "greeting": "I walked out to the mailbox with this card and came back with a handful of daisies. I wish I could tuck one under the stamp.",
+  "alt": "A weathered mailbox with a raised red flag stands among daisies and tall grass.",
+  "duration": 75.9,
+  "lines": [
+   {
+    "text": "The Red Flag Is Up.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "There’s a little red flag sticking up above the field. It belongs to a mailbox with a rounded top and a good bit of weather on it.",
+    "start": 4.55,
+    "end": 17.48
+   },
+   {
+    "text": "I like the way those white flowers have come up around the post. The mower must have gone right around them.",
+    "start": 18.53,
+    "end": 28.72
+   },
+   {
+    "text": "Suppose we slipped a postcard in there today. I’d turn it over and write this on the back.",
+    "start": 29.77,
+    "end": 38.6
+   },
+   {
+    "text": "I walked out to the mailbox with this card and came back with a handful of daisies. I wish I could tuck one under the stamp.",
+    "start": 39.65,
+    "end": 52.12
+   },
+   {
+    "text": "You know what I like to see in the mail? My own name in somebody else’s handwriting.",
+    "start": 53.77,
+    "end": 62.15
+   },
+   {
+    "text": "What would you tuck into a line or two? We could send the red of that flag, or a handful of those flowers.",
+    "start": 63.2,
+    "end": 74.41
+   }
+  ],
+  "prompt": "What would you tuck under the stamp?",
+  "script": "The Red Flag Is Up.\n\nThere’s a little red flag sticking up above the field. It belongs to a mailbox with a rounded top and a good bit of weather on it.\n\nI like the way those white flowers have come up around the post. The mower must have gone right around them.\n\nSuppose we slipped a postcard in there today. I’d turn it over and write this on the back.\n\nI walked out to the mailbox with this card and came back with a handful of daisies. I wish I could tuck one under the stamp.\n\nYou know what I like to see in the mail? My own name in somebody else’s handwriting.\n\nWhat would you tuck into a line or two? We could send the red of that flag, or a handful of those flowers."
+ },
+ {
+  "title": "The Lane Between the Walls",
+  "greeting": "I took the long way today. The lane was so narrow we would have had to walk single file, and you know how much I like to walk beside you.",
+  "alt": "Pink blossoms spill over a stone wall beside a sunlit lane that leads to a tile roof.",
+  "duration": 75.4,
+  "lines": [
+   {
+    "text": "The Lane Between the Walls.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "I nearly walked right past the prettiest part of this lane. I was looking at the pink flowers spilling over the wall.",
+    "start": 4.55,
+    "end": 15.2
+   },
+   {
+    "text": "Then I looked down. There was a whole second garden at my feet, made of little patches of sunlight.",
+    "start": 16.25,
+    "end": 25.64
+   },
+   {
+    "text": "You could walk from one bright spot to the next all the way up to the house.",
+    "start": 26.7,
+    "end": 34.75
+   },
+   {
+    "text": "Here’s the note that came with the picture.",
+    "start": 35.8,
+    "end": 39.76
+   },
+   {
+    "text": "I took the long way today. The lane was so narrow we would have had to walk single file, and you know how much I like to walk beside you.",
+    "start": 40.81,
+    "end": 55.21
+   },
+   {
+    "text": "I think I’d take my time getting to the end of that lane. I’d like to see where the light goes when the branches move.",
+    "start": 56.86,
+    "end": 68.88
+   },
+   {
+    "text": "Which part would you tell someone about first?",
+    "start": 69.92,
+    "end": 73.88
+   }
+  ],
+  "prompt": "Where do you think this lane leads?",
+  "script": "The Lane Between the Walls.\n\nI nearly walked right past the prettiest part of this lane. I was looking at the pink flowers spilling over the wall.\n\nThen I looked down. There was a whole second garden at my feet, made of little patches of sunlight.\n\nYou could walk from one bright spot to the next all the way up to the house.\n\nHere’s the note that came with the picture.\n\nI took the long way today. The lane was so narrow we would have had to walk single file, and you know how much I like to walk beside you.\n\nI think I’d take my time getting to the end of that lane. I’d like to see where the light goes when the branches move.\n\nWhich part would you tell someone about first?"
+ },
+ {
+  "title": "A Windmill on the Hill",
+  "greeting": "Up here the wind took my hat for a little walk of its own. You would have laughed to see me chase it.",
+  "alt": "Four lattice sails cross above the arched doorway of a hilltop windmill.",
+  "duration": 77.0,
+  "lines": [
+   {
+    "text": "A Windmill on the Hill.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "Have you ever stood still and waited for a little wind? That’s what I feel like doing on this hill.",
+    "start": 4.55,
+    "end": 14.29
+   },
+   {
+    "text": "The path curves up to a door. Just above it, one long arm of the windmill reaches down toward the ground.",
+    "start": 15.34,
+    "end": 25.64
+   },
+   {
+    "text": "I can almost feel a breeze lifting the hair off the back of my neck.",
+    "start": 26.7,
+    "end": 33.84
+   },
+   {
+    "text": "The writing on the other side of the card goes like this.",
+    "start": 34.89,
+    "end": 40.67
+   },
+   {
+    "text": "Up here the wind took my hat for a little walk of its own. You would have laughed to see me chase it.",
+    "start": 41.72,
+    "end": 52.83
+   },
+   {
+    "text": "I’d like to lean back against that tree and watch one of those long arms make its way around.",
+    "start": 54.48,
+    "end": 63.44
+   },
+   {
+    "text": "If you sent this view to a friend, would you put a little wind in the picture, or leave the air perfectly still?",
+    "start": 64.49,
+    "end": 75.5
+   }
+  ],
+  "prompt": "What might the breeze carry up this hill?",
+  "script": "A Windmill on the Hill.\n\nHave you ever stood still and waited for a little wind? That’s what I feel like doing on this hill.\n\nThe path curves up to a door. Just above it, one long arm of the windmill reaches down toward the ground.\n\nI can almost feel a breeze lifting the hair off the back of my neck.\n\nThe writing on the other side of the card goes like this.\n\nUp here the wind took my hat for a little walk of its own. You would have laughed to see me chase it.\n\nI’d like to lean back against that tree and watch one of those long arms make its way around.\n\nIf you sent this view to a friend, would you put a little wind in the picture, or leave the air perfectly still?"
+ },
+ {
+  "title": "Where the Creek Runs Under",
+  "greeting": "I leaned on the rail and sent a leaf down the creek. By the time I got to the other side of the bridge, it was halfway to your house.",
+  "alt": "A stone arch spans a shallow creek beneath a wooden rail and a leafy canopy.",
+  "duration": 75.5,
+  "lines": [
+   {
+    "text": "Where the Creek Runs Under.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "I meant to walk straight across this bridge. Then I saw what was happening underneath it.",
+    "start": 4.55,
+    "end": 12.47
+   },
+   {
+    "text": "The water goes dark just inside the arch. A little farther on, where it tumbles over the stones, it turns white.",
+    "start": 13.52,
+    "end": 23.94
+   },
+   {
+    "text": "I think I could pick out that sound with my eyes closed.",
+    "start": 24.98,
+    "end": 30.77
+   },
+   {
+    "text": "Let’s turn the postcard over. Someone’s left us a few words.",
+    "start": 31.81,
+    "end": 37.46
+   },
+   {
+    "text": "I leaned on the rail and sent a leaf down the creek. By the time I got to the other side of the bridge, it was halfway to your house.",
+    "start": 38.51,
+    "end": 52.91
+   },
+   {
+    "text": "I’d rest my elbows on that railing for a while. Maybe a leaf would come floating out on the other side.",
+    "start": 54.56,
+    "end": 64.75
+   },
+   {
+    "text": "If this card could carry a sound along with it, what would you like somebody to hear?",
+    "start": 65.81,
+    "end": 73.97
+   }
+  ],
+  "prompt": "What would you listen for under the bridge?",
+  "script": "Where the Creek Runs Under.\n\nI meant to walk straight across this bridge. Then I saw what was happening underneath it.\n\nThe water goes dark just inside the arch. A little farther on, where it tumbles over the stones, it turns white.\n\nI think I could pick out that sound with my eyes closed.\n\nLet’s turn the postcard over. Someone’s left us a few words.\n\nI leaned on the rail and sent a leaf down the creek. By the time I got to the other side of the bridge, it was halfway to your house.\n\nI’d rest my elbows on that railing for a while. Maybe a leaf would come floating out on the other side.\n\nIf this card could carry a sound along with it, what would you like somebody to hear?"
+ },
+ {
+  "title": "Company at the Red Barn",
+  "greeting": "The hens came running as soon as I rattled the pail. The dog opened one eye and decided it could wait.",
+  "alt": "A boy scatters grain near three hens while a woman and a golden dog look on by a red barn.",
+  "duration": 73.2,
+  "lines": [
+   {
+    "text": "Company at the Red Barn.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "There’s a bend in the road by the red barn. From here, I can see the sun on the roof and the dark little window high up under the peak.",
+    "start": 4.55,
+    "end": 18.95
+   },
+   {
+    "text": "From that window you’d have a fine view of a boy feeding the hens. I wonder if the dog is hoping for a little breakfast, too.",
+    "start": 20.0,
+    "end": 32.58
+   },
+   {
+    "text": "I’d save a little space on the back of this card for a hello.",
+    "start": 33.63,
+    "end": 40.32
+   },
+   {
+    "text": "The hens came running as soon as I rattled the pail. The dog opened one eye and decided it could wait.",
+    "start": 41.37,
+    "end": 51.57
+   },
+   {
+    "text": "That barn red would make a fine color for a postage stamp. A green one would look good, too.",
+    "start": 53.22,
+    "end": 62.61
+   },
+   {
+    "text": "Is there a detail in this picture you’d like to put on a stamp of your own?",
+    "start": 63.66,
+    "end": 71.72
+   }
+  ],
+  "prompt": "Who might be the first to greet you?",
+  "script": "Company at the Red Barn.\n\nThere’s a bend in the road by the red barn. From here, I can see the sun on the roof and the dark little window high up under the peak.\n\nFrom that window you’d have a fine view of a boy feeding the hens. I wonder if the dog is hoping for a little breakfast, too.\n\nI’d save a little space on the back of this card for a hello.\n\nThe hens came running as soon as I rattled the pail. The dog opened one eye and decided it could wait.\n\nThat barn red would make a fine color for a postage stamp. A green one would look good, too.\n\nIs there a detail in this picture you’d like to put on a stamp of your own?"
+ },
+ {
+  "title": "Fruit Under the Awning",
+  "greeting": "I meant to buy a peach for each of us. Then I saw the pears, so now we’ll have to share one of everything.",
+  "alt": "A striped awning shades a roadside fruit stand with a checked cloth and a bicycle alongside.",
+  "duration": 72.2,
+  "lines": [
+   {
+    "text": "Fruit Under the Awning.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "I stopped for one thing, and now I’m standing here with both hands full.",
+    "start": 4.55,
+    "end": 11.35
+   },
+   {
+    "text": "See the fruit under that striped awning? The grapes are up high, and those soft, rosy peaches are right out front.",
+    "start": 12.4,
+    "end": 22.82
+   },
+   {
+    "text": "There’s a bicycle over to the side. I wonder how much fruit a person could get home in that basket.",
+    "start": 23.87,
+    "end": 33.61
+   },
+   {
+    "text": "I’d send a note along with it.",
+    "start": 34.66,
+    "end": 38.16
+   },
+   {
+    "text": "I meant to buy a peach for each of us. Then I saw the pears, so now we’ll have to share one of everything.",
+    "start": 39.21,
+    "end": 50.88
+   },
+   {
+    "text": "I can picture a bowl on the kitchen table, a knife, and two small plates.",
+    "start": 52.53,
+    "end": 59.9
+   },
+   {
+    "text": "What would you cut into first? I might have a few of those grapes while you’re making up your mind.",
+    "start": 60.95,
+    "end": 70.69
+   }
+  ],
+  "prompt": "Which fruit would you split with a friend?",
+  "script": "Fruit Under the Awning.\n\nI stopped for one thing, and now I’m standing here with both hands full.\n\nSee the fruit under that striped awning? The grapes are up high, and those soft, rosy peaches are right out front.\n\nThere’s a bicycle over to the side. I wonder how much fruit a person could get home in that basket.\n\nI’d send a note along with it.\n\nI meant to buy a peach for each of us. Then I saw the pears, so now we’ll have to share one of everything.\n\nI can picture a bowl on the kitchen table, a knife, and two small plates.\n\nWhat would you cut into first? I might have a few of those grapes while you’re making up your mind."
+ },
+ {
+  "title": "Flowers in the Front Basket",
+  "greeting": "I went out on my bike for a loaf of bread. I came home with flowers instead. How about toast tomorrow?",
+  "alt": "A blue bicycle with pink and white flowers in the basket rests against a picket fence.",
+  "duration": 71.9,
+  "lines": [
+   {
+    "text": "Flowers in the Front Basket.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "Somebody found a good place to leave a bicycle. It’s leaning against a picket fence, with a whole bunch of flowers riding up front.",
+    "start": 4.55,
+    "end": 16.22
+   },
+   {
+    "text": "I like that little bit of pink against the blue. It makes me want to know who’s getting the flowers.",
+    "start": 17.27,
+    "end": 27.01
+   },
+   {
+    "text": "There’s a message on the back. Shall we read it?",
+    "start": 28.06,
+    "end": 33.25
+   },
+   {
+    "text": "I went out on my bike for a loaf of bread. I came home with flowers instead. How about toast tomorrow?",
+    "start": 34.3,
+    "end": 44.82
+   },
+   {
+    "text": "If I were making the delivery, I’d walk the bike the last few yards. I wouldn’t want to lose a single bloom.",
+    "start": 46.47,
+    "end": 57.23
+   },
+   {
+    "text": "What would you carry home in that basket? I think I could fit a loaf of bread in there after all, right beside the flowers.",
+    "start": 58.28,
+    "end": 70.4
+   }
+  ],
+  "prompt": "What would you carry home in that basket?",
+  "script": "Flowers in the Front Basket.\n\nSomebody found a good place to leave a bicycle. It’s leaning against a picket fence, with a whole bunch of flowers riding up front.\n\nI like that little bit of pink against the blue. It makes me want to know who’s getting the flowers.\n\nThere’s a message on the back. Shall we read it?\n\nI went out on my bike for a loaf of bread. I came home with flowers instead. How about toast tomorrow?\n\nIf I were making the delivery, I’d walk the bike the last few yards. I wouldn’t want to lose a single bloom.\n\nWhat would you carry home in that basket? I think I could fit a loaf of bread in there after all, right beside the flowers."
+ },
+ {
+  "title": "Hay and High Apples",
+  "greeting": "The sweetest apple is always the one just out of reach. I’m saving it for you, if you’ll bring the ladder.",
+  "alt": "A pitchfork leans against a golden haystack beside a branch of red apples.",
+  "duration": 72.6,
+  "lines": [
+   {
+    "text": "Hay and High Apples.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "There’s enough gold in this haystack to fill the whole card. See how the hay hangs down in layers? It reminds me of the eaves of a house.",
+    "start": 4.55,
+    "end": 18.25
+   },
+   {
+    "text": "Someone’s left a fork leaning against the side. I think it’s time for a break.",
+    "start": 19.3,
+    "end": 26.77
+   },
+   {
+    "text": "Let’s see what the person who sent us this picture had to say.",
+    "start": 27.82,
+    "end": 34.05
+   },
+   {
+    "text": "The sweetest apple is always the one just out of reach. I’m saving it for you, if you’ll bring the ladder.",
+    "start": 35.1,
+    "end": 45.41
+   },
+   {
+    "text": "I can imagine a dry rustle as you pull out one long stem. And right around the corner, there’s an apple tree.",
+    "start": 47.05,
+    "end": 57.81
+   },
+   {
+    "text": "If you could send a bit of this afternoon through the mail, would it be the smell of the hay or the taste of an apple?",
+    "start": 58.87,
+    "end": 71.12
+   }
+  ],
+  "prompt": "What might you smell on this patch of ground?",
+  "script": "Hay and High Apples.\n\nThere’s enough gold in this haystack to fill the whole card. See how the hay hangs down in layers? It reminds me of the eaves of a house.\n\nSomeone’s left a fork leaning against the side. I think it’s time for a break.\n\nLet’s see what the person who sent us this picture had to say.\n\nThe sweetest apple is always the one just out of reach. I’m saving it for you, if you’ll bring the ladder.\n\nI can imagine a dry rustle as you pull out one long stem. And right around the corner, there’s an apple tree.\n\nIf you could send a bit of this afternoon through the mail, would it be the smell of the hay or the taste of an apple?"
+ },
+ {
+  "title": "A Rest by the Well",
+  "greeting": "I found a patch of shade big enough for two. Bring your news and take all afternoon to tell it.",
+  "alt": "A man in a straw hat sits beside a stone well with his hands resting on a walking stick.",
+  "duration": 70.1,
+  "lines": [
+   {
+    "text": "A Rest by the Well.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "I wonder how long that fellow’s been sitting there. He’s got a good spot on the edge of the well, with a tree overhead and his hands folded over his stick.",
+    "start": 4.55,
+    "end": 19.41
+   },
+   {
+    "text": "I think I’d sit down beside him. We could listen to the leaves for a minute before either of us said a word.",
+    "start": 20.46,
+    "end": 31.56
+   },
+   {
+    "text": "Here’s the greeting that came with the card.",
+    "start": 32.61,
+    "end": 36.57
+   },
+   {
+    "text": "I found a patch of shade big enough for two. Bring your news and take all afternoon to tell it.",
+    "start": 37.62,
+    "end": 47.36
+   },
+   {
+    "text": "There’s something I like about two people looking out in the same direction. A story can start up whenever it wants to.",
+    "start": 49.01,
+    "end": 59.66
+   },
+   {
+    "text": "What would you say if you joined him there? A simple hello would suit me fine.",
+    "start": 60.71,
+    "end": 68.63
+   }
+  ],
+  "prompt": "What would you say if you sat down beside him?",
+  "script": "A Rest by the Well.\n\nI wonder how long that fellow’s been sitting there. He’s got a good spot on the edge of the well, with a tree overhead and his hands folded over his stick.\n\nI think I’d sit down beside him. We could listen to the leaves for a minute before either of us said a word.\n\nHere’s the greeting that came with the card.\n\nI found a patch of shade big enough for two. Bring your news and take all afternoon to tell it.\n\nThere’s something I like about two people looking out in the same direction. A story can start up whenever it wants to.\n\nWhat would you say if you joined him there? A simple hello would suit me fine."
+ },
+ {
+  "title": "The Water Tower at Dusk",
+  "greeting": "I can see the old water tower from miles away. That’s when I start looking forward to the sound of your screen door.",
+  "alt": "A round water tank on tall supports rises above a grassy hill in the evening light.",
+  "duration": 74.5,
+  "lines": [
+   {
+    "text": "The Water Tower at Dusk.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "As far away as we are, I can still see the little railing all the way around the water tower.",
+    "start": 4.55,
+    "end": 14.08
+   },
+   {
+    "text": "From up there, you could probably see the next town. From down here, the whole sky seems to fit between the legs of that tower.",
+    "start": 15.13,
+    "end": 27.37
+   },
+   {
+    "text": "Look at the warm light on the metal.",
+    "start": 28.41,
+    "end": 32.38
+   },
+   {
+    "text": "On the back of the card, somebody’s written a few lines.",
+    "start": 33.42,
+    "end": 38.86
+   },
+   {
+    "text": "I can see the old water tower from miles away. That’s when I start looking forward to the sound of your screen door.",
+    "start": 39.91,
+    "end": 51.02
+   },
+   {
+    "text": "Imagine giving directions to a friend who’s never been out this way. You could say, just keep going until you see that tower.",
+    "start": 52.66,
+    "end": 63.88
+   },
+   {
+    "text": "Is there a landmark you’d put on a postcard to help someone find their way to you?",
+    "start": 64.93,
+    "end": 72.99
+   }
+  ],
+  "prompt": "How would you know you were almost home?",
+  "script": "The Water Tower at Dusk.\n\nAs far away as we are, I can still see the little railing all the way around the water tower.\n\nFrom up there, you could probably see the next town. From down here, the whole sky seems to fit between the legs of that tower.\n\nLook at the warm light on the metal.\n\nOn the back of the card, somebody’s written a few lines.\n\nI can see the old water tower from miles away. That’s when I start looking forward to the sound of your screen door.\n\nImagine giving directions to a friend who’s never been out this way. You could say, just keep going until you see that tower.\n\nIs there a landmark you’d put on a postcard to help someone find their way to you?"
+ },
+ {
+  "title": "A Handful of Wildflowers",
+  "greeting": "I picked just enough for the little blue bottle you gave me. It’s back on the windowsill where it belongs.",
+  "alt": "A woman in a straw hat bends to gather wildflowers beside a basket in the grass.",
+  "duration": 71.6,
+  "lines": [
+   {
+    "text": "A Handful of Wildflowers.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "She’s got a handful of flowers already, but there’s one more she’s reaching for.",
+    "start": 4.55,
+    "end": 11.35
+   },
+   {
+    "text": "It’s a little white daisy, down low in the grass. I think that’s the one I’d have picked, too.",
+    "start": 12.4,
+    "end": 21.91
+   },
+   {
+    "text": "There’s a basket close by, and a ribbon on her hat that’s just about the color of her skirt.",
+    "start": 22.96,
+    "end": 32.03
+   },
+   {
+    "text": "Here’s what it says on the other side.",
+    "start": 33.08,
+    "end": 37.04
+   },
+   {
+    "text": "I picked just enough for the little blue bottle you gave me. It’s back on the windowsill where it belongs.",
+    "start": 38.09,
+    "end": 47.83
+   },
+   {
+    "text": "I’d put those flowers in a jar on the windowsill. Every time I went to rinse out a cup, there they’d be.",
+    "start": 49.48,
+    "end": 60.24
+   },
+   {
+    "text": "Where would you put them? Maybe that’s the line you’d send back to the person who picked them.",
+    "start": 61.29,
+    "end": 70.12
+   }
+  ],
+  "prompt": "Which flower would you leave growing in the field?",
+  "script": "A Handful of Wildflowers.\n\nShe’s got a handful of flowers already, but there’s one more she’s reaching for.\n\nIt’s a little white daisy, down low in the grass. I think that’s the one I’d have picked, too.\n\nThere’s a basket close by, and a ribbon on her hat that’s just about the color of her skirt.\n\nHere’s what it says on the other side.\n\nI picked just enough for the little blue bottle you gave me. It’s back on the windowsill where it belongs.\n\nI’d put those flowers in a jar on the windowsill. Every time I went to rinse out a cup, there they’d be.\n\nWhere would you put them? Maybe that’s the line you’d send back to the person who picked them."
+ },
+ {
+  "title": "The Porch Light Is On",
+  "greeting": "I’ll leave the porch light on and the chairs just as they are. Come around the front so I can see you coming.",
+  "alt": "Warm light shines from the windows of a farmhouse with a front porch, pink flowers and a bicycle under a tree.",
+  "duration": 76.5,
+  "lines": [
+   {
+    "text": "The Porch Light Is On.",
+    "start": 0.5,
+    "end": 3.15
+   },
+   {
+    "text": "You can tell a lot about a place from the way it looks at the end of the day.",
+    "start": 4.55,
+    "end": 13.52
+   },
+   {
+    "text": "I like a house where you can see a light from the road. This one has a porch that runs clear across the front.",
+    "start": 14.57,
+    "end": 26.12
+   },
+   {
+    "text": "I wonder who’ll be the first to come down those steps to meet us.",
+    "start": 27.18,
+    "end": 33.87
+   },
+   {
+    "text": "Here’s the last postcard in the bunch.",
+    "start": 34.92,
+    "end": 38.42
+   },
+   {
+    "text": "I’ll leave the porch light on and the chairs just as they are. Come around the front so I can see you coming.",
+    "start": 39.47,
+    "end": 50.58
+   },
+   {
+    "text": "We started out at a mailbox in a field. Now we’ve come all the way up to the front door.",
+    "start": 52.23,
+    "end": 61.97
+   },
+   {
+    "text": "Is there a picture from the road you’d like to take inside with you? We can keep it out on the table for a while.",
+    "start": 63.02,
+    "end": 75.03
+   }
+  ],
+  "prompt": "What would you like to hear as you walk up the steps?",
+  "script": "The Porch Light Is On.\n\nYou can tell a lot about a place from the way it looks at the end of the day.\n\nI like a house where you can see a light from the road. This one has a porch that runs clear across the front.\n\nI wonder who’ll be the first to come down those steps to meet us.\n\nHere’s the last postcard in the bunch.\n\nI’ll leave the porch light on and the chairs just as they are. Come around the front so I can see you coming.\n\nWe started out at a mailbox in a field. Now we’ve come all the way up to the front door.\n\nIs there a picture from the road you’d like to take inside with you? We can keep it out on the table for a while."
+ }
+];
+const $=id=>document.getElementById(id);
+const pad=n=>String(n).padStart(2,'0');
+const time=s=>Math.floor(Math.max(0,s)/60)+':'+pad(Math.floor(Math.max(0,s)%60));
+const art=n=>'img/illu_'+pad(n)+'.jpg';
+// Device narration uses locally installed English voices.
+// Durations are estimates. Repositioning moves to the nearest spoken word.
+class Reader extends EventTarget {
+ constructor(){
+  super();this.paused=true;this.ended=false;this.readyState=0;this.position=0;this.version=0;this.clock=0;this.src='';this.duration=0;
+  this.synth=window.speechSynthesis;this.synth?.getVoices();
+ }
+ fire(kind){this.dispatchEvent(new Event(kind))}
+ load(){
+  this.halt();this.paused=true;this.ended=false;this.error=null;
+  const t=tracks[Number(this.src)-1];this.duration=t.duration;this.lines=t.lines;this.readyState=1;this.position=0;
+  const token=this.version;queueMicrotask(()=>{if(this.version===token)this.fire('loadedmetadata')});
+ }
+ get currentTime(){return this.position}
+ set currentTime(value){
+  const active=!this.paused;
+  this.halt();this.ended=false;this.position=Math.max(0,Math.min(this.duration-.05,value));
+  if(active)this.speak();
+  this.fire('timeupdate');
+ }
+ halt(){
+  this.version++;clearInterval(this.clock);clearTimeout(this.delay);
+  if(this.utterance){this.synth?.cancel();this.utterance=null;}
+ }
+ pause(){
+  if(this.paused)return;
+  this.halt();this.paused=true;this.fire('pause')
+ }
+ play(){
+  if(!this.paused)return Promise.resolve();
+  if(this.ended){this.position=0;this.ended=false}
+  const voices=this.synth?.getVoices().filter(v=>v.localService&&/^en(?:[-_]|$)/i.test(v.lang))||[];
+  this.voice=voices.find(v=>v.lang==='en-US')||voices[0];
+  if(!this.voice||!window.SpeechSynthesisUtterance){this.fail();return Promise.resolve()}
+  this.paused=false;this.speak();return Promise.resolve();
+ }
+ fail(){
+   this.halt();this.error=true;this.paused=true;this.fire('error')
+ }
+ speak(){
+  const id=++this.version;
+  const lineNumber=this.lines.findIndex(line=>line.end>this.position);
+  if(lineNumber<0){this.finish();return}
+  const line=this.lines[lineNumber];
+  const words=line.text.split(/\s+/);
+  const ratio=Math.max(0,(this.position-line.start)/(line.end-line.start));
+  const first=Math.min(words.length-1,Math.floor(words.length*ratio));
+  const start=line.start+(line.end-line.start)*first/words.length;
+  const item=new SpeechSynthesisUtterance(words.slice(first).join(' '));
+  item.voice=this.voice;item.lang=this.voice.lang;item.rate=.88;item.pitch=1;
+  this.utterance=item;
+  item.onstart=()=>{
+   if(id!==this.version)return;
+   this.fire('playing');this.position=start;
+   const now=performance.now();
+   this.clock=setInterval(()=>{this.position=Math.min(line.end-.03,start+(performance.now()-now)/1000);this.fire('timeupdate')},200)
+  };
+  item.onend=()=>{
+   if(id!==this.version)return;
+   clearInterval(this.clock);this.utterance=null;
+   if(lineNumber===this.lines.length-1){this.finish();return}
+   this.position=line.end;this.fire('timeupdate');
+   const next=this.lines[lineNumber+1];
+   this.delay=setTimeout(()=>{this.position=next.start;this.speak()},Math.max(300,(next.start-line.end)*1000));
+  };
+  item.onerror=()=>{if(id===this.version)this.fail()};
+  try{this.synth.speak(item)}catch{this.fail()}
+ }
+ finish(){
+  this.halt();this.paused=true;this.ended=true;this.position=this.duration;this.fire('timeupdate');this.fire('ended');
+ }
+}
+
+const sound=n=>String(n);
+const key='wr-pic-vol04-audio-v1', audio=new Reader(), seek=$('seek');
+let prior={};
+try { prior=JSON.parse(localStorage.getItem(key))||{}; } catch {}
+const opened=n=>n<=2||state.unlocked;
+const state={unlocked:prior.unlocked===true,
+ current:1,
+ done:tracks.map((_,i)=>prior.done?.[i]===true&&(i<2||prior.unlocked===true)),
+ places:tracks.map((t,i)=>Number.isFinite(prior.places?.[i])&&prior.places[i]>=0&&prior.places[i]<t.duration-0.3?prior.places[i]:0)};
+if(Number.isInteger(prior.current)&&prior.current>0&&prior.current<=tracks.length&&opened(prior.current)) state.current=prior.current;
+let pending=0, restore=0, lastSecond=-1, cycle=0;
+function save(){
+ try{localStorage.setItem(key,JSON.stringify(state))}catch{$('warning').hidden=false}
+}
+function remember(){
+ if(!audio.readyState||restore>0||audio.ended||!Number.isFinite(audio.currentTime))return;
+ const s=audio.currentTime;
+ state.places[state.current-1]=s;
+ if(lastSecond!==Math.floor(s)){lastSecond=Math.floor(s);save()}
+}
+function goTo(id,block='start'){
+ $(id).focus();
+ $(id).scrollIntoView({block});
+}
+function showPlayer(){
+ $('title').focus();
+ $('now').scrollIntoView({block:'start'});
+}
+function updateSeek(){
+ const total=Number.isFinite(audio.duration)&&audio.duration>0?audio.duration:tracks[state.current-1].duration;
+ const at=audio.ended?total:Math.min(total,restore||audio.currentTime||0);
+ const duration=Math.round(total), seconds=audio.ended?duration:Math.floor(at);
+ seek.max=total;
+ if(!seek.matches(':active'))seek.value=at;
+ $('elapsed').textContent=time(seconds);
+ $('left').textContent='About '+time(duration-seconds)+' left';
+ seek.setAttribute('aria-valuetext',time(seconds)+' of '+time(duration));
+}
+function label(message,error=false){
+ $('status').textContent=message;
+ $('status').classList.toggle('error',error);
+}
+const cards=tracks.map((t,i)=>{
+ const n=i+1, li=document.createElement('li'), b=document.createElement('button');
+ b.className='track';b.type='button';b.dataset.n=n;
+ b.innerHTML='<span class="num"></span><img alt="" width="86" height="86"><span><span class="name"></span><span class="meta"><span class="duration"></span><span class="state"></span></span></span>';
+ b.querySelector('.num').textContent=pad(n);
+ b.querySelector('img').src=art(n);
+ b.querySelector('.name').textContent=t.title;
+ b.querySelector('.duration').textContent='~'+time(Math.round(t.duration));
+ b.addEventListener('click',()=>select(n,true));
+ li.append(b);$('trackList').append(li);return b;
+});
+function refresh(){
+ const n=state.current, playing=!audio.paused&&!audio.ended;
+ const count=state.done.filter(Boolean).length;
+ $('finish').hidden=count!==tracks.length;
+ $('reply').hidden=!state.done[n-1];
+ $('count').textContent=count+' of 12 heard';
+ $('meter').value=count;
+ $('bonus').hidden=state.unlocked;
+ $('prev').disabled=n===1;$('next').disabled=n===tracks.length;
+ $('toggleText').textContent=playing?'Pause':'Play';
+ $('symbol').setAttribute('href',playing?'#pause':'#play');
+ $('toggle').setAttribute('aria-label',(playing?'Pause':'Play')+' track '+pad(n)+', '+tracks[n-1].title);
+ cards.forEach((b,i)=>{
+  const k=i+1, current=k===n, locked=!opened(k), done=state.done[i], text=b.querySelector('.state');
+  const status=locked?'Locked':current&&playing?'Playing':done?'Heard':current?'Selected':k<=2?'Free':state.places[i]>.5?'Paused':'Open';
+  const icon=locked?'lock':current&&playing?'play':done?'check':'';
+  b.setAttribute('aria-current',String(current));b.dataset.locked=locked;
+  text.innerHTML=icon?'<svg aria-hidden="true"><use href="#'+icon+'"/></svg>':'';
+  text.append(status);
+  b.setAttribute('aria-label','Track '+pad(k)+', '+tracks[i].title+', '+status+(locked?'. Enter the book code to listen.':''));
+ });
+}
+function select(n,jump=false,initial=false){
+ if(n<1||n>tracks.length)return;
+ if(!opened(n)){
+  pending=n;$('alert').textContent='';$('code').removeAttribute('aria-invalid');
+  $('offer').textContent='Track '+pad(n)+' is locked. Enter the code to open all 12 tracks.';
+  goTo('code','center');return;
+ }
+ pending=0;
+ if(!initial&&n===state.current){if(jump)showPlayer();return}
+ if(!initial){remember();audio.pause()}
+ cycle++;state.current=n;
+ const t=tracks[n-1];
+ restore=state.places[n-1];lastSecond=-1;
+ $('art').src=art(n);$('art').alt=t.alt;
+ $('picture').setAttribute('aria-label','Enlarge the picture. '+t.alt);
+ $('title').textContent=t.title;
+ $('number').textContent='Track '+pad(n)+(n<=2?' · Free':'');
+ $('bookPage').textContent='Book page '+(11+4*(n-1));
+ $('greeting').textContent=t.greeting;
+ $('prompt').textContent=t.prompt;
+ $('transcript').open=false;
+ $('reading').replaceChildren(...t.script.split(/\n\n+/).map(line=>{const p=document.createElement('p');p.textContent=line;return p}));
+ audio.src=sound(n);audio.load();
+ updateSeek();refresh();save();
+ label(restore>0?'Paused':'Ready');
+ if(jump)showPlayer();
+ else if(!initial&&(n===1||n===tracks.length))$('toggle').focus();
+}
+audio.addEventListener('loadedmetadata',()=>{
+ if(restore>0){audio.currentTime=restore;restore=0}
+ updateSeek();
+});
+audio.addEventListener('timeupdate',()=>{updateSeek();remember()});
+audio.addEventListener('playing',()=>{label('Playing');refresh()});
+audio.addEventListener('pause',()=>{
+ if(!audio.paused||audio.ended||!audio.readyState)return;
+ remember();save();label('Paused');refresh();
+});
+audio.addEventListener('ended',()=>{
+ if(!audio.ended)return;
+ state.done[state.current-1]=true;
+ state.places[state.current-1]=0;
+ save();updateSeek();refresh();label('Finished');
+});
+audio.addEventListener('error',()=>{label('No local English voice available. Read along is open below.',true);$('transcript').open=true;refresh()});
+seek.addEventListener('input',()=>{
+ if(!audio.readyState){restore=Number(seek.value);updateSeek();return}
+ audio.currentTime=Number(seek.value);restore=0;remember();save();updateSeek();
+ if(audio.paused)label('Paused');
+});
+$('toggle').addEventListener('click',()=>{
+ if(!audio.paused){audio.pause();return}
+ const token=cycle;
+ 
+ if(audio.ended)audio.currentTime=0;
+ audio.play().catch(err=>{if(cycle===token&&err.name!=='AbortError'){label('Tap Play again or try Read along.',true);refresh()}});
+});
+$('prev').addEventListener('click',()=>select(state.current-1));
+$('next').addEventListener('click',()=>select(state.current+1));
+$('choose').addEventListener('click',()=>goTo('listHeading'));
+$('revisit').addEventListener('click',()=>goTo('listHeading'));
+$('back').addEventListener('click',showPlayer);
+$('picture').addEventListener('click',()=>{
+ $('bigTitle').textContent=$('title').textContent;
+ $('bigArt').src=art(state.current);$('bigArt').alt=$('art').alt;
+ $('viewer').showModal();
+});
+$('close').addEventListener('click',()=>$('viewer').close());
+function unlock(){
+ const field=$('code');
+ if(state.unlocked)return;
+ if(field.value.trim()!=='3048'){
+  field.setAttribute('aria-invalid','true');
+  $('alert').textContent='That code doesn’t match. Check the four digits on page 99.';
+  field.focus();field.select();return;
+ }
+ state.unlocked=true;field.value='';$('alert').textContent='';field.removeAttribute('aria-invalid');
+ refresh();save();
+ $('news').textContent='All 12 tracks are open.';
+ if(pending)select(pending,true);else goTo('listHeading');
+}
+$('code').addEventListener('input',()=>{$('alert').textContent='';$('code').removeAttribute('aria-invalid')});
+$('code').addEventListener('keydown',event=>{if(event.key==='Enter')unlock()});
+$('unlock').addEventListener('click',unlock);
+window.addEventListener('pagehide',()=>{audio.pause();remember();save()});
+select(state.current,false,true);
+if(state.unlocked)$('news').textContent='All 12 tracks are open.';
+})();
+</script>
+</body>
+</html>
