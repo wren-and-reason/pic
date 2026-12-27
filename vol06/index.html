@@ -1,0 +1,533 @@
+<!doctype html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf5e7">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'; img-src 'self' data:; media-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; connect-src 'none'">
+<title>The Pear Tree Outside the Gate · Come Along · Audio Guide · Wren &amp; Reason</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--paper:#fbf5e7;--ivory:#fffdf8;--ink:#29251d;--gold:#8a520f;--brown:#63390a;--green:#254d3c;--fern:#e9efe4;--line:#d4be94;--honey:#f9ebd1;--muted:#594d3d;--blue:#124e9b;--rust:#912c17;--serif:Georgia,"Times New Roman",serif;--sans:"Segoe UI",Arial,sans-serif;font:100% var(--sans);color:var(--ink);background:var(--paper);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{font-size:1.1875rem;line-height:1.48;margin:0 auto;max-width:1144px;padding:0 clamp(12px,3.2vw,40px);overflow-wrap:anywhere}
+svg{width:25px;height:25px;fill:currentColor;flex:none}
+img{display:block;max-width:100%;height:auto}
+h1,h2,p,ol,figure,h3{margin:0}
+h1,h2,h3{font-family:var(--serif);line-height:1.1;text-wrap:balance;letter-spacing:-.02em}
+h1{font-size:clamp(2rem,5vw,3.42rem);margin-top:5px}
+h2{font-size:clamp(1.75rem,3.3vw,2.25rem)}
+p{text-wrap:pretty}
+button,input{font:inherit;touch-action:manipulation;min-width:52px;min-height:54px;color:inherit}
+button{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--gold);border-radius:12px;line-height:1.24;cursor:pointer;padding:10px 15px;background:var(--ivory);font-weight:700;color:var(--brown)}
+button:hover{background:var(--honey)}
+button:active{transform:translateY(1px)}
+button.primary{background:var(--gold);color:white}
+button.primary:hover{background:var(--brown);border-color:var(--brown)}
+button:focus-visible,input:focus-visible{outline:4px solid var(--blue);outline-offset:3px}
+[tabindex="-1"]:focus{outline:0}
+header,footer,.row,.brand,.meta,.times,.digits,.tools{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+header,footer{padding:14px 0;border-bottom:1px solid var(--line)}
+.brand{font:700 1.55rem var(--serif);justify-content:flex-start;gap:9px}
+.brand img{mix-blend-mode:multiply}
+.series,.eyebrow,.meta,.time-note,.marker{color:var(--gold);font-size:1.125rem;font-weight:700}
+.series{margin-right:auto;padding-left:14px;border-left:1px solid var(--line)}
+.quiet{background:none;border:none;text-decoration:underline;text-underline-offset:4px;padding:8px}
+.intro{padding:clamp(18px,3vw,32px) 0 22px}
+.eyebrow{letter-spacing:.06em;text-transform:uppercase}
+.panel{background:var(--ivory);border:1px solid var(--line);border-radius:20px;padding:clamp(16px,2.4vw,28px)}
+#now{box-shadow:0 5px 15px #6940120a;scroll-margin:8px}
+.player{display:grid;grid-template-columns:minmax(0,43%) minmax(0,1fr);gap:clamp(24px,3.4vw,46px);align-items:center}
+#picture{width:100%;aspect-ratio:1;position:relative;padding:0;display:block;border:none;overflow:hidden;border-radius:10px}
+#art{width:100%;height:100%;object-fit:cover}
+.zoom{position:absolute;bottom:10px;right:10px;background:var(--ivory);border-radius:50%;width:50px;height:50px;display:grid;place-items:center;box-shadow:0 1px 8px #50350f40}
+#title{margin:8px 0 0;font-size:clamp(1.8rem,3.8vw,2.6rem)}
+.meta,.times{gap:8px}
+#bookPage,.times,.note,footer{color:var(--muted);font-size:1.125rem}
+#bookPage{font-weight:500}
+.tools{margin-top:18px;display:grid;grid-template-columns:60px minmax(0,1fr) 60px}
+.tools button{min-height:62px}
+#toggle{font-size:1.44rem}
+#seek{display:block;margin:3px 0 -7px;width:100%;accent-color:var(--gold);cursor:pointer}
+.times{font-variant-numeric:tabular-nums}
+#status{font-weight:700;color:var(--green)}
+#pair{width:100%;margin-top:18px;color:var(--green);border-color:var(--green);background:var(--fern)}
+#pair:hover{background:#d9e7d5}
+#pairText{font-size:1.125rem}
+#pairName{text-align:center;color:var(--green);margin:6px 0 4px;font-weight:600;font-size:1.125rem}
+#readButton{width:100%;margin:0 auto}
+#compare{margin-top:22px;padding-top:20px;border-top:1px solid var(--line);display:grid;gap:18px;grid-template-columns:auto minmax(0,1fr);align-items:center}
+#compare h3{font:700 1.125rem var(--sans);letter-spacing:0;color:var(--gold);margin-bottom:5px}
+#cue{font-family:var(--serif);font-size:1.47rem;line-height:1.28}
+#viewPair{position:relative;background:transparent;border:0;padding:0;display:flex;gap:5px;border-radius:8px}
+#viewPair img{width:90px;aspect-ratio:1;border-radius:6px}
+#viewPair .zoom{width:38px;height:38px;bottom:4px;right:4px}
+.note{margin-top:12px}
+#reading{margin:22px auto 0;border-top:1px solid var(--line);padding-top:22px;max-width:42rem}
+#spoken{font:1.5rem/1.55 var(--serif)}
+#spoken p{margin-top:14px}
+#spoken span.active{color:var(--green);background:#f8e6bc}
+#finish,#access,.catalog{margin-top:30px}
+#finish{background:var(--fern);border-color:#8a9d86;color:var(--green)}
+#finish button{margin-top:14px}
+#finish h2,#access h2,.catalog h2{margin-bottom:8px}
+#access{display:grid;grid-template-columns:minmax(0,1fr) minmax(260px,30%);align-items:center;gap:16px 28px;background:var(--honey);padding:clamp(18px,2.4vw,28px);border-radius:16px}
+#where{margin-top:6px}
+.entry label{display:block;margin-bottom:7px;font-weight:700}
+.digits{flex-wrap:nowrap}#unlock{flex-shrink:0;white-space:nowrap}
+#code{border:2px solid var(--gold);background:var(--ivory);border-radius:10px;text-align:center;width:100%;min-width:90px;font-weight:700;font-size:1.4rem;letter-spacing:.12em}
+#alert,#error,#warning{color:var(--rust);font-weight:700;grid-column:1/-1}
+#alert:empty,#error:empty,#news:empty{display:none}
+#error,#warning,#news{margin-top:12px}
+#news,#count{font-weight:700;color:var(--green)}
+#meter{width:100%;height:14px;accent-color:var(--green)}
+#trackList{list-style:none;padding:0;margin-top:20px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px}
+#trackList button{align-items:stretch;gap:14px;text-align:left;width:100%;height:100%;border:1px solid var(--line);color:var(--ink);border-radius:13px;display:grid;grid-template-columns:94px minmax(0,1fr);padding:12px}
+#trackList img{width:100%;align-self:center;border-radius:7px}
+#trackList button[aria-current]{box-shadow:inset 0 0 0 2px var(--green);border-color:var(--green);background:var(--fern)}
+.trackInfo{display:flex;align-items:flex-start;justify-content:center;flex-direction:column;gap:5px}
+.trackTitle{font:700 1.32rem/1.1 var(--serif)}
+.state{font-size:1.125rem;font-weight:500;color:var(--muted);display:flex;align-items:center;gap:6px}
+.state svg{width:19px;height:19px}
+[aria-current] .state{color:var(--green);font-weight:700}
+footer{margin-top:26px;border-top:1px solid var(--line);border-bottom:none}
+dialog{padding:16px;max-width:min(1190px,97vw);max-height:96vh;border:1px solid var(--line);background:var(--ivory);color:var(--ink);border-radius:16px}
+dialog::backdrop{background:#231d14c9}
+dialog .row{position:sticky;top:-16px;background:var(--ivory);padding-bottom:12px;margin-bottom:4px}
+#bigArt{display:grid;gap:12px;justify-content:center}
+#bigArt.two{grid-template-columns:repeat(2,minmax(0,1fr))}
+#bigArt img{max-height:70vh;object-fit:contain;width:auto}
+#bigArt figcaption{font-weight:700;margin-bottom:6px;color:var(--gold);font-size:1.125rem}
+#bigQuestion{font:1.45rem/1.3 var(--serif);margin-top:12px;max-width:52rem}
+@media(max-width:1030px){#trackList{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:760px){
+.player,#access{grid-template-columns:minmax(0,1fr);gap:18px}
+#picture{max-width:min(56vw,320px);margin:auto}
+#access{gap:12px}.entry{max-width:360px}
+#trackList{grid-template-columns:minmax(0,1fr)}
+#pair{margin-top:13px}
+#compare{margin-top:14px;padding-top:16px}
+#viewPair img{width:64px}
+#bigArt.two{grid-template-columns:minmax(0,1fr)}
+#bigArt img{margin:auto}
+.series{display:none}
+header,footer{padding:7px 0;gap:4px}
+.brand{font-size:1.25rem;gap:4px}
+.brand img{width:40px}
+.intro{padding:16px 0}
+h1{font-size:2rem}
+.eyebrow{letter-spacing:.04em}
+.tools{grid-template-columns:54px minmax(0,1fr) 54px;gap:9px;margin-top:14px}
+.tools button{min-height:58px}
+#title{font-size:1.86rem;margin-top:4px}
+#toggle{font-size:1.25rem}
+#seek{margin-top:0}
+#cue{font-size:1.36rem}
+#spoken{font-size:1.35rem}
+#pair{padding-left:6px;padding-right:6px;gap:6px}
+#pair svg{width:21px}
+#pairName{margin-bottom:0}
+}
+@media(max-width:540px){#compare{grid-template-columns:1fr;gap:12px}#viewPair{justify-self:start}#viewPair img{width:82px}#trackList button{grid-template-columns:82px 1fr}#bigTitle{font-size:1.5rem}}
+@media(max-width:365px){.brand{font-size:1.16rem}.brand img{width:32px}button{padding:8px}.tools{gap:6px}.times{font-size:1.125rem;gap:4px}.tools button{padding:6px;gap:3px}#trackList button{grid-template-columns:70px 1fr}.digits{flex-wrap:wrap}.digits button{flex:1}.panel{padding:12px}}
+@media(forced-colors:active){[aria-current]{outline:3px solid CanvasText}#spoken span.active{text-decoration:underline}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+ <symbol id="play" viewBox="0 0 24 24"><path d="M5 3 21 12 5 21Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+ <symbol id="previous" viewBox="0 0 24 24"><path d="M4 3h3v18H4zM8 12 20 3v18z"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="M17 3h3v18h-3zM16 12 4 3v18z"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" fill="none"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6M6.5 10h7M10 6.5v7"/></g></symbol>
+
+ <symbol id="pairing" viewBox="0 0 24 24"><path d="M2 4v16l10-8zM12 4v16l10-8z"/></symbol>
+ <symbol id="closeMark" viewBox="0 0 24 24"><path d="M5 5 19 19M5 19 19 5" stroke="currentColor" stroke-width="3" stroke-linecap="round"/></symbol>
+ <symbol id="sound" viewBox="0 0 24 24"><path d="M3 14v-4m5 9V5m4 17V2m4 15V7m5 8V9" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round"/></symbol>
+ <symbol id="book" viewBox="0 0 24 24"><path d="M2 4q5-1 10 2 5-3 10-2v15q-5-1-10 2-5-3-10-2zm10 2v15" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" fill="none"/></symbol>
+</svg>
+<header>
+ <div class="brand"><img alt="" width="50" height="50" src="data:image/png;base64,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">Wren &amp; Reason</div>
+ <span class="series">PIC · Volume 06</span>
+ <button id="choose" class="quiet">All 12 tracks</button>
+</header>
+<main>
+ <div class="intro">
+  <p class="eyebrow">Come Along · Audio Guide</p>
+  <h1>The Pear Tree Outside the Gate</h1>
+ </div>
+ <section class="panel" id="now" aria-labelledby="title">
+  <div class="player">
+   <button id="picture" aria-haspopup="dialog" aria-label="Enlarge picture"><img src="img/illu_01.jpg" alt="" id="art" width="1500" height="1500"><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span></button>
+   <div>
+    <div class="meta"><span id="number"></span><span id="bookPage"></span></div>
+    <h2 id="title" aria-live="polite" aria-atomic="true"></h2>
+    <div class="tools">
+     <button id="prev" aria-label="Previous month"><svg aria-hidden="true"><use href="#previous"/></svg></button>
+     <button id="toggle" class="primary"><svg aria-hidden="true"><use id="symbol" href="#play"/></svg><span id="toggleText">Play</span></button>
+     <button id="next" aria-label="Next month"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+    </div>
+    <input id="seek" type="range" min="0" max="100" value="0" step="0.1" aria-label="Playback position">
+    <div class="times"><span id="elapsed">0:00</span><span role="status" id="status" aria-live="polite">Ready</span><span id="left"></span></div>
+    <button id="pair"><svg aria-hidden="true"><use id="pairIcon" href="#pairing"/></svg><span id="pairText">Play this month and the next</span></button>
+    <p id="pairName" aria-live="polite"></p>
+    <button id="readButton" class="quiet" aria-expanded="false" aria-controls="reading"><svg aria-hidden="true"><use href="#book"/></svg><span id="readText">Read along</span></button>
+   </div>
+  </div>
+  <p id="error" role="alert"></p>
+  <section id="reading" hidden aria-labelledby="scriptHeading">
+   <h3 id="scriptHeading"></h3>
+   <div id="spoken"></div>
+  </section>
+  <div id="compare">
+   <button id="viewPair" aria-label="See both pictures" aria-haspopup="dialog"><img id="one" alt=""><img id="two" alt=""><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span></button>
+   <div><h3 id="comparison"></h3><p id="cue"></p></div>
+  </div>
+  <p id="voice" class="note" hidden>Uses a local English voice on your device. Listening times are approximate.</p>
+ </section>
+ <section id="finish" class="panel" aria-live="polite" hidden>
+  <h2>A year at the gate</h2>
+  <p>You’ve heard all twelve months. Which afternoon would you spend under the pear tree?</p>
+  <button id="revisit">Return to a favorite</button>
+ </section>
+ <p id="news" role="status" aria-live="polite"></p>
+ <section id="access" aria-labelledby="accessTitle">
+  <div>
+   <h2 id="accessTitle">Two free tracks</h2>
+   <p>January and February are free. Your book code opens all twelve months.</p>
+   <p id="where">Find the four-digit code on page 99, “Come Along · Audio Guide,” in your PIC Volume 06 book.</p>
+  </div>
+  <div class="entry"><label for="code">Book code</label><div class="digits">
+   <input id="code" inputmode="numeric" pattern="[0-9]{4}" spellcheck="false" autocomplete="off" aria-describedby="where alert">
+   <button id="unlock" class="primary">Unlock</button>
+  </div></div>
+  <p id="alert" role="alert"></p>
+ </section>
+ <section class="catalog" aria-labelledby="listHeading">
+  <div class="row"><h2 id="listHeading" tabindex="-1">A year in pictures</h2><span id="count"></span></div>
+  <progress id="meter" value="0" max="12" aria-labelledby="count"></progress>
+  <p>Choose a track and tap Play. Nothing plays automatically.</p>
+  <ol id="trackList"></ol>
+ </section>
+ <p id="warning" hidden role="status">Your place can be kept for this visit only.</p>
+ <noscript>Turn on JavaScript to use the audio guide.</noscript>
+</main>
+<footer><span>Wren &amp; Reason · Eunju Song</span><button id="back" class="quiet">Back to player</button></footer>
+<dialog id="viewer" aria-labelledby="bigTitle"><div class="row"><h2 id="bigTitle"></h2><button class="quiet" id="close" autofocus>Close</button></div><div id="bigArt"></div><p id="bigQuestion" hidden></p></dialog>
+<script>
+'use strict';
+(()=>{
+const tracks=[{"month":"January","title":"Snow on the Branches","question":"Where can you see more of the path in February?","alt":"Snow rests along the forked pear branches. A narrow path leads up to a wooden gate.","image":"img/illu_01.jpg","script":"January. Somebody has left a sled leaning against the house. You can see the red of the runners from here. Everything else seems to have come in out of the snow, except for the old pear tree. Follow the trunk up from the yard. About halfway up the window it opens into two great arms. Snow lies along the tops of them in long, loose folds. Down below, the gate wears a much smaller helping. I like the way the boards still show their honey color. Beyond them a green car waits beside the garage. There’s a path to the gate, just wide enough for one pair of boots. For a minute, let’s leave it exactly as it is.","lines":["January.","Somebody has left a sled leaning against the house.","You can see the red of the runners from here.","Everything else seems to have come in out of the snow, except for the old pear tree.","Follow the trunk up from the yard.","About halfway up the window it opens into two great arms.","Snow lies along the tops of them in long, loose folds.","Down below, the gate wears a much smaller helping.","I like the way the boards still show their honey color.","Beyond them a green car waits beside the garage.","There’s a path to the gate, just wide enough for one pair of boots.","For a minute, let’s leave it exactly as it is."],"seconds":66},{"month":"February","title":"Buds at the Tips","question":"How do the little points on the twigs change in March?","alt":"The branches are bare except for tiny buds. The path shows between patches of snow.","image":"img/illu_02.jpg","script":"February. I went out to look at the ends of the branches this morning. The wet ground made a soft sucking sound under my shoes. There’s more grass now, with a little snow left along the edges of the walk. Up over the gate, against that clear blue sky, are some of the smallest things in the picture. Tiny reddish buds sit at the tips of the twigs. They look like the last few stitches in a piece of sewing. There’s a bit of that same red down by the watering can, and more in the window. If you follow it all the way back up the tree, you might find a twig you missed the first time.","lines":["February.","I went out to look at the ends of the branches this morning.","The wet ground made a soft sucking sound under my shoes.","There’s more grass now, with a little snow left along the edges of the walk.","Up over the gate, against that clear blue sky, are some of the smallest things in the picture.","Tiny reddish buds sit at the tips of the twigs.","They look like the last few stitches in a piece of sewing.","There’s a bit of that same red down by the watering can, and more in the window.","If you follow it all the way back up the tree, you might find a twig you missed the first time."],"seconds":66},{"month":"March","title":"Round White Buds","question":"Which looks softer to you, a closed bud or an open blossom?","alt":"Round pale buds dot the twigs above the gate, with yellow flowers by the trunk.","image":"img/illu_03.jpg","script":"March. Look at the tops of those two gateposts. Each has a little cap of its own. Now let your eyes travel higher, past the far fence and the roof of the white house, up into the pear tree. The buds have little caps, too. Some are as round as the buttons on a sweater. A touch of pink shows here and there through the white. Down by the trunk, the first bright yellow flowers are already open. I could look at them all morning. But there’s a particular bud, right out at the end of a branch, that keeps drawing me back. I wonder if that one will be open when I come out tomorrow.","lines":["March.","Look at the tops of those two gateposts.","Each has a little cap of its own.","Now let your eyes travel higher, past the far fence and the roof of the white house, up into the pear tree.","The buds have little caps, too.","Some are as round as the buttons on a sweater.","A touch of pink shows here and there through the white.","Down by the trunk, the first bright yellow flowers are already open.","I could look at them all morning.","But there’s a particular bud, right out at the end of a branch, that keeps drawing me back.","I wonder if that one will be open when I come out tomorrow."],"seconds":64},{"month":"April","title":"A Cloud of Blossoms","question":"Where does May let more blue sky show through?","alt":"Clusters of white flowers spread across the crown of the pear tree.","image":"img/illu_04.jpg","script":"April. A branch full of white blossoms reaches almost to the roof. I wish I could pull that branch a little closer and see right into the heart of a flower. From down here, the blossoms gather in great billows, with a patch of blue showing through now and then. There’s another tree in bloom, farther off. Look just beyond the gate, toward the green car. That soft cloud of pink is about the size of a handful of flowers from where we’re standing. A breeze could bring a whole shower of white petals down on this side of the fence. I’d like to be here when it does, with a dark coat on, to catch a few on my sleeve.","lines":["April.","A branch full of white blossoms reaches almost to the roof.","I wish I could pull that branch a little closer and see right into the heart of a flower.","From down here, the blossoms gather in great billows, with a patch of blue showing through now and then.","There’s another tree in bloom, farther off.","Look just beyond the gate, toward the green car.","That soft cloud of pink is about the size of a handful of flowers from where we’re standing.","A breeze could bring a whole shower of white petals down on this side of the fence.","I’d like to be here when it does, with a dark coat on, to catch a few on my sleeve."],"seconds":67},{"month":"May","title":"New Leaves","question":"Which greens look deeper in June?","alt":"Small bright leaves fill the branches, leaving glimmers of blue sky between them.","image":"img/illu_05.jpg","script":"May. The morning light comes through the new leaves, and suddenly the whole yard seems bigger. There’s room to see between the branches again. Some leaves are nearly yellow. A few are just the color of the grass at the edge of the path. By the wall, a tall patch of purple flowers leans toward the tree. The old sled is still there. I keep thinking somebody will put it away, and every morning there it is, as much a part of the yard as the watering can. Take a look along the path. A few pale petals have made their way down to the stones. I’d walk around them if I could.","lines":["May.","The morning light comes through the new leaves, and suddenly the whole yard seems bigger.","There’s room to see between the branches again.","Some leaves are nearly yellow.","A few are just the color of the grass at the edge of the path.","By the wall, a tall patch of purple flowers leans toward the tree.","The old sled is still there.","I keep thinking somebody will put it away, and every morning there it is, as much a part of the yard as the watering can.","Take a look along the path.","A few pale petals have made their way down to the stones.","I’d walk around them if I could."],"seconds":63},{"month":"June","title":"Little Green Pears","question":"How does the shade move across the gate in July?","alt":"Small green pears hang among the darker leaves above the gate.","image":"img/illu_06.jpg","script":"June. A little green pear hangs out at the end of a branch. It takes a moment to see it. The leaves are green, the field is green, and even the car beyond the fence has joined in. Then you notice the round end of the fruit and the way it narrows at the stem. Once I see one pear, I begin to see others. A few white flowers are still tucked in among the leaves. And down near the gate, the garden seems to have used up all the other colors. There’s pink beside the watering can and purple close to the trunk. I think I’ll stay here in the middle of all this green a little longer.","lines":["June.","A little green pear hangs out at the end of a branch.","It takes a moment to see it.","The leaves are green, the field is green, and even the car beyond the fence has joined in.","Then you notice the round end of the fruit and the way it narrows at the stem.","Once I see one pear, I begin to see others.","A few white flowers are still tucked in among the leaves.","And down near the gate, the garden seems to have used up all the other colors.","There’s pink beside the watering can and purple close to the trunk.","I think I’ll stay here in the middle of all this green a little longer."],"seconds":66},{"month":"July","title":"Shade on the Gate","question":"What stands out in August where July was green?","alt":"Dense green branches cast patches of shade on the gate and path.","image":"img/illu_07.jpg","script":"July. Here’s a good place to stop on a hot afternoon. The pear tree has spread its leaves so thickly that there’s a whole room of shade underneath. Step into it for a moment. You can still see the bright field through the fence. On our side of the gate, little pieces of sunlight have slipped through the leaves and landed all over the boards. One is near the latch. Another lies across the slanting strip of wood. The pattern looks as if it might shift with the smallest breath of air. Close to the house, the blue flowers seem especially cool. I can almost feel the difference between the two sides of that gate.","lines":["July.","Here’s a good place to stop on a hot afternoon.","The pear tree has spread its leaves so thickly that there’s a whole room of shade underneath.","Step into it for a moment.","You can still see the bright field through the fence.","On our side of the gate, little pieces of sunlight have slipped through the leaves and landed all over the boards.","One is near the latch.","Another lies across the slanting strip of wood.","The pattern looks as if it might shift with the smallest breath of air.","Close to the house, the blue flowers seem especially cool.","I can almost feel the difference between the two sides of that gate."],"seconds":64},{"month":"August","title":"Two Golden Pears","question":"Where would you reach for a pear in each picture?","alt":"Two yellow pears hang above the gate on the right side of the tree.","image":"img/illu_08.jpg","script":"August. I was watching the far trees turn orange when I noticed something much closer. A pear, bright as a lamp, hanging over the gate. And just above it, a second one. The higher pear has leaves gathered around its stem. The lower one has a little more room to swing. There’s enough sunlight on each to show the curve of the skin. I’d take the lower one in my hand and give it the gentlest lift. If it came away easily, I’d carry it straight to the kitchen. If it held on, I’d come back tomorrow. For today, I’m quite happy to look up and see two gold lights in the tree.","lines":["August.","I was watching the far trees turn orange when I noticed something much closer.","A pear, bright as a lamp, hanging over the gate.","And just above it, a second one.","The higher pear has leaves gathered around its stem.","The lower one has a little more room to swing.","There’s enough sunlight on each to show the curve of the skin.","I’d take the lower one in my hand and give it the gentlest lift.","If it came away easily, I’d carry it straight to the kitchen.","If it held on, I’d come back tomorrow.","For today, I’m quite happy to look up and see two gold lights in the tree."],"seconds":63},{"month":"September","title":"A Basket by the Gate","question":"What can you see beside the gate when the basket is gone?","alt":"A woven basket of pears sits beside the right gatepost, near the watering can.","image":"img/illu_09.jpg","script":"September. A basket has turned up beside the gate. It has a high, curved handle, just the kind you can slip an arm through when you need a hand for the latch. The pears are piled high above the rim. A couple more have found a soft place to land in the grass. Beside the basket stands the watering can, with a handle of its own. I like seeing those two curves together. One for bringing water out to the garden and one for carrying fruit back in. If we were going to take a basketful up to the house, I’d walk slowly. There’s a particularly nice pear on top, and I’d hate to have it roll away.","lines":["September.","A basket has turned up beside the gate.","It has a high, curved handle, just the kind you can slip an arm through when you need a hand for the latch.","The pears are piled high above the rim.","A couple more have found a soft place to land in the grass.","Beside the basket stands the watering can, with a handle of its own.","I like seeing those two curves together.","One for bringing water out to the garden and one for carrying fruit back in.","If we were going to take a basketful up to the house, I’d walk slowly.","There’s a particularly nice pear on top, and I’d hate to have it roll away."],"seconds":66},{"month":"October","title":"A Single Yellow Leaf","question":"Where does your eye find yellow in November?","alt":"One golden leaf hangs on a high twig above a nearly bare tree.","image":"img/illu_10.jpg","script":"October. All that blue sky was up there the whole time. It’s good to see so much of it again. The long branch reaches out over the gate, and near the far end hangs a single yellow leaf. I can imagine it turning on its stem, showing first one side and then the other. There’s plenty of gold in the trees across the field. But that one small leaf, with all the space around it, gets my attention. Down below, the basket has gone. The watering can is back in plain view. I wonder which will happen first, a hand coming out to bring the can inside, or that yellow leaf letting go.","lines":["October.","All that blue sky was up there the whole time.","It’s good to see so much of it again.","The long branch reaches out over the gate, and near the far end hangs a single yellow leaf.","I can imagine it turning on its stem, showing first one side and then the other.","There’s plenty of gold in the trees across the field.","But that one small leaf, with all the space around it, gets my attention.","Down below, the basket has gone.","The watering can is back in plain view.","I wonder which will happen first, a hand coming out to bring the can inside, or that yellow leaf letting go."],"seconds":63},{"month":"November","title":"An Empty Nest","question":"What draws your eye to the branch in each month?","alt":"An empty nest sits in a fork high on the right. Fallen leaves scatter across the path.","image":"img/illu_11.jpg","script":"November. There’s a little woven bowl in the pear tree. Follow the long branch toward the right and you’ll come to it, tucked in where the wood divides. An empty nest. From here you can just see the dark hollow in the middle. A few leaves still hang above it. Most of the others have come to rest on the path or in the grass, where their edges curl up like little hands. I imagine walking very slowly through them, listening to the dry shuffle with every step. Then stopping by the gate, looking up, and wondering how many trips it took to carry all those twigs, one at a time, into the tree.","lines":["November.","There’s a little woven bowl in the pear tree.","Follow the long branch toward the right and you’ll come to it, tucked in where the wood divides.","An empty nest.","From here you can just see the dark hollow in the middle.","A few leaves still hang above it.","Most of the others have come to rest on the path or in the grass, where their edges curl up like little hands.","I imagine walking very slowly through them, listening to the dry shuffle with every step.","Then stopping by the gate, looking up, and wondering how many trips it took to carry all those twigs, one at a time, into the tree."],"seconds":63},{"month":"December","title":"A Winter Bird","question":"How does that snowy branch look in January without the bird?","alt":"A small bird with an orange breast sits just above the snowy fork of the tree.","image":"img/illu_12.jpg","script":"December. We have a visitor. A small bird sits on the long snowy branch above the gate. There’s a rusty glow on its breast, a warm little spot against the white. Its tail points down the branch, and its head is turned toward the open sky. For a moment the whole yard seems to be waiting with it. Snow has settled on the gateposts and in the fork of the tree. The little house across the way is still in sight. I can picture the bird lifting off, shaking a bit of snow loose as it goes. But it hasn’t moved yet. We can stay here at the window and keep it company.","lines":["December.","We have a visitor.","A small bird sits on the long snowy branch above the gate.","There’s a rusty glow on its breast, a warm little spot against the white.","Its tail points down the branch, and its head is turned toward the open sky.","For a moment the whole yard seems to be waiting with it.","Snow has settled on the gateposts and in the fork of the tree.","The little house across the way is still in sight.","I can picture the bird lifting off, shaking a bit of snow loose as it goes.","But it hasn’t moved yet.","We can stay here at the window and keep it company."],"seconds":63}];
+const recorded=false;
+const $=id=>document.getElementById(id);
+const write=(id,value)=>{$(id).textContent=value};
+const pad=n=>String(n).padStart(2,'0');
+const fmt=n=>Math.floor(n/60)+':'+pad(Math.floor(n)%60);
+const following=i=>(i+1)%12;
+const storeKey='wr.pic.vol06.pear.v1';
+const normal=()=>({unlocked:false,current:0,done:Array(12).fill(false),at:Array(12).fill(0)});
+let state=normal();
+try{
+ const s=JSON.parse(localStorage.getItem(storeKey));
+ if(s){
+  state.unlocked=s.unlocked===true;
+  if(Number.isInteger(s.current)&&s.current>=0&&s.current<(state.unlocked?12:2))state.current=s.current;
+  tracks.forEach((t,i)=>{
+   if(!state.unlocked&&i>1)return;
+   state.done[i]=s.done?.[i]===true;
+   const sec=s.at?.[i];
+   if(Number.isFinite(sec)&&sec>=0&&sec<t.seconds)state.at[i]=sec;
+  })
+ }
+}catch{}
+function save(){
+ try{localStorage.setItem(storeKey,JSON.stringify(state))}catch{$('warning').hidden=false}
+}
+const allowed=i=>state.unlocked||i<2;
+function jump(id){
+ const el=$(id);el.focus();el.scrollIntoView({block:'start'})
+}
+function show(){
+ $('toggle').focus();$('now').scrollIntoView({block:'start'})
+}
+function setReading(open){
+ $('reading').hidden=!open;
+ $('readButton').setAttribute('aria-expanded',String(open));
+ write('readText',open?'Hide text':'Read along')
+}
+let activeLine=null;
+function highlight(n){
+ if(activeLine)activeLine.classList.remove('active');
+ activeLine=n===null?null:$('line'+n);
+ if(activeLine)activeLine.classList.add('active')
+}
+function makePlayer(){
+ const synth=window.speechSynthesis;
+ function localVoice(){
+  const options=synth?.getVoices().filter(v=>v.localService===true&&/^en(?:-|_|$)/i.test(v.lang))||[];
+  return options.find(v=>/^en[-_]US$/i.test(v.lang))||options[0]
+ }
+ localVoice();
+ return new class extends EventTarget{
+  constructor(){
+   super();this.readyState=0;this.paused=true;this.ended=false;
+   this.pos=0;this.duration=0;this.timer=0;this.deadline=0;this.ticket=0;this.utterance=null
+  }
+  emit(name){this.dispatchEvent(new Event(name))}
+  silence(){
+   this.ticket++;clearInterval(this.timer);clearTimeout(this.deadline);
+   if(this.utterance&&synth)synth.cancel();
+   this.utterance=null;this.paused=true;highlight(null)
+  }
+  load(track,at){
+   this.silence();this.ended=false;this.track=track;this.readyState=1;
+   this.duration=track.seconds;this.pos=at<this.duration-.12?at:0;
+   this.words=track.script.trim().split(/\s+/);
+   this.cuts=[];let cursor=0;
+   track.lines.forEach(s=>{cursor+=s.split(/\s+/).length;this.cuts.push(cursor)})
+  }
+  get currentTime(){return this.pos}
+  set currentTime(value){
+   const playing=!this.paused;this.silence();
+   this.pos=Math.max(0,Math.min(this.duration-.1,value));this.ended=false;
+   this.emit('timeupdate');if(playing)this.play()
+  }
+  pause(){
+   if(!this.paused){this.silence();this.emit('pause')}
+  }
+  fail(){this.silence();this.emit('error')}
+  async play(){
+   if(!this.paused)return;
+   this.silence();this.paused=false;this.ended=false;
+   if(!synth||!window.SpeechSynthesisUtterance){this.fail();return}
+   const id=this.ticket;
+   let voice=localVoice();
+   for(let k=0;k<6&&!voice;k++){
+    await new Promise(done=>setTimeout(done,125));
+    if(id!==this.ticket)return;
+    voice=localVoice()
+   }
+   if(!voice){this.fail();return}
+   const n=this.words.length,step=this.duration/n;
+   let start=Math.min(n-1,Math.floor(this.pos/step));
+   const speak=()=>{
+    if(id!==this.ticket)return;
+    if(start===n){
+     this.silence();this.ended=true;this.pos=this.duration;this.emit('ended');return
+    }
+    const index=this.cuts.findIndex(end=>end>start);
+    const stop=Math.min(this.cuts[index],start+24);
+    const line=this.words.slice(start,stop).join(' ');
+    const u=new SpeechSynthesisUtterance(line);
+    this.utterance=u;u.voice=voice;u.lang=voice.lang;u.rate=.70;u.pitch=1;
+    const valid=()=>id===this.ticket&&this.utterance===u;
+    const update=position=>{
+     if(!valid())return;
+     this.pos=Math.max(this.pos,Math.min(stop*step-.05,position));this.emit('timeupdate')
+    };
+    u.onstart=()=>{
+     if(!valid())return;
+     clearTimeout(this.deadline);highlight(index);
+     const now=performance.now();
+     this.timer=setInterval(()=>update(start*step+(performance.now()-now)/1000),220);
+     this.emit('playing')
+    };
+    u.onboundary=event=>{
+     if(!valid()||event.charIndex<0)return;
+     const offset=(line.slice(0,event.charIndex).match(/\s+/g)||[]).length;
+     update((start+offset)*step)
+    };
+    u.onerror=()=>{if(valid())this.fail()};
+    u.onend=()=>{
+     if(!valid())return;
+     clearTimeout(this.deadline);clearInterval(this.timer);this.utterance=null;
+     this.pos=stop*step;this.emit('timeupdate');start=stop;speak()
+    };
+    this.deadline=setTimeout(()=>{if(valid())this.fail()},7000);
+    try{synth.speak(u)}catch{this.fail()}
+   };
+   speak()
+  }
+ }
+}
+
+const audio=makePlayer();
+$('voice').hidden=recorded;
+let pairStart=null,compareFrom=state.current,pending=null,cycle=0,lastSave=0;
+const cardStates=[];
+tracks.forEach((t,i)=>{
+ const li=document.createElement('li'),b=document.createElement('button');
+ b.innerHTML='<img alt="" width="1500" height="1500"><span class="trackInfo"><span class="marker"></span><span class="trackTitle"></span><span class="state"><svg aria-hidden="true"><use/></svg><span></span></span></span>';
+ b.querySelector('img').src=t.image;
+ b.querySelector('.marker').textContent=pad(i+1)+' · '+t.month;
+ b.querySelector('.trackTitle').textContent=t.title;
+ b.onclick=()=>choose(i,true);
+ cardStates.push({b,icon:b.querySelector('use'),line:b.querySelector('.state span')});
+ li.append(b);$('trackList').append(li)
+});
+function refresh(){
+ let count=0;
+ cardStates.forEach(({b,icon,line},i)=>{
+  const current=i===state.current;
+  if(current)b.setAttribute('aria-current','true');else b.removeAttribute('aria-current');
+  if(state.done[i])count++;
+  const locked=!allowed(i);
+  const status=locked?'Locked':current&&!audio.paused?'Playing':state.done[i]?'Heard':current?'Selected':state.at[i]>0?'Paused':!state.unlocked?'Free':fmt(tracks[i].seconds);
+  icon.setAttribute('href',locked?'#lock':status==='Playing'?'#sound':state.done[i]?'#check':'#play');
+  line.textContent=status
+ });
+ write('count',count+' of 12 heard');
+ $('meter').value=count;$('finish').hidden=count!==12;$('access').hidden=state.unlocked
+}
+function updatePair(){
+ const i=state.current,first=pairStart??i,second=following(first);
+ const joined=pairStart!==null;
+ write('pairText',joined?'End paired play':'Play this month and the next');
+ $('pairIcon').setAttribute('href',joined?'#closeMark':allowed(second)?'#pairing':'#lock');
+ write('pairName',tracks[first].month+' → '+tracks[second].month+(joined?(first===i?' · 1 of 2':' · 2 of 2'):''));
+}
+function showComparison(first){
+ compareFrom=first;
+ const a=tracks[first],b=tracks[following(first)];
+ $('one').src=a.image;$('two').src=b.image;
+ $('viewPair').setAttribute('aria-label','Compare '+a.month+' and '+b.month+' pictures');
+ write('comparison',a.month+' and '+b.month);
+ write('cue',a.question)
+}
+function reading(t){
+ highlight(null);$('spoken').replaceChildren();
+ write('scriptHeading',t.month+' · '+t.title);
+ const size=Math.ceil(t.lines.length/3);
+ let p;
+ t.lines.forEach((line,k)=>{
+  if(k%size===0){p=document.createElement('p');$('spoken').append(p)}
+  const span=document.createElement('span');span.id='line'+k;span.textContent=line;
+  p.append(span,' ')
+ })
+}
+function status(label){
+ write('status',label);
+ $('symbol').setAttribute('href',audio.paused?'#play':'#pause');
+ write('toggleText',audio.paused?(audio.ended?'Replay':'Play'):'Pause');refresh()
+}
+function clock(){
+ const duration=audio.duration||tracks[state.current].seconds;
+ const at=Math.min(duration,Math.max(0,audio.currentTime||0));
+ $('seek').max=String(duration);$('seek').value=String(at);
+ $('seek').setAttribute('aria-valuetext',fmt(at)+' elapsed, '+fmt(Math.ceil(duration-at))+' left');
+ write('elapsed',fmt(at));write('left',fmt(Math.ceil(duration-at))+' left')
+}
+function remember(force=false){
+ if(!audio.ended&&audio.readyState)state.at[state.current]=audio.currentTime;
+ const now=Date.now();
+ if(force||now-lastSave>1500){lastSave=now;save()}
+}
+function issue(){
+ pairStart=null;updatePair();setReading(true);highlight(null);
+ write('error',recorded?'This recording can’t play here. The text is open below.':'No local English voice is ready. The text is open below.');
+ status('Read along')
+}
+function requestCode(i,retain=false){
+ audio.pause();pending=retain?state.current:i;
+ write('alert','Enter your book code to open '+tracks[i].month+'.');
+ $('code').focus();$('access').scrollIntoView({block:'center'})
+}
+function choose(i,focus=false,mode='single'){
+ if(!allowed(i)){requestCode(i);return}
+ cycle++;pending=null;
+ if(mode!=='initial'){audio.pause();remember(true)}
+ if(mode!=='second'){pairStart=null;setReading(false)}
+ if(mode==='second')state.at[i]=0;
+ state.current=i;
+ const t=tracks[i];
+ write('number',pad(i+1)+' · '+t.month);write('title',t.title);write('bookPage','Page '+(11+4*i));
+ $('art').src=t.image;$('art').alt=t.alt;
+ $('picture').setAttribute('aria-label','Enlarge '+t.month+' picture. '+t.alt);
+ write('error','');write('alert','');
+ reading(t);showComparison(pairStart??i);
+ audio.load(t,state.at[i]);updatePair();clock();status(state.at[i]>.2?'Paused':'Ready');save();
+ if(focus)show()
+}
+function play(){
+ write('error','');
+ if(audio.ended){audio.currentTime=0;showComparison(pairStart??state.current)}
+ const token=cycle;
+ audio.play().catch(e=>{if(token===cycle&&e.name!=='AbortError')issue()});
+ if(!audio.paused)status('Playing')
+}
+audio.addEventListener('timeupdate',()=>{clock();remember()});
+audio.addEventListener('playing',()=>status('Playing'));
+audio.addEventListener('pause',()=>{if(audio.paused&&!audio.ended&&audio.readyState){remember(true);status('Paused')}});
+audio.addEventListener('error',issue);
+audio.addEventListener('ended',()=>{
+ if(!audio.ended)return;
+ const i=state.current;
+ state.done[i]=true;state.at[i]=0;save();clock();highlight(null);
+ if(pairStart===i&&allowed(following(i))){
+  choose(following(i),false,'second');play()
+ }else{
+  pairStart=null;updatePair();status('Finished');
+  if(state.done.every(Boolean))$('finish').scrollIntoView({block:'nearest'})
+ }
+});
+$('toggle').onclick=()=>{if(audio.paused)play();else audio.pause()};
+$('seek').oninput=()=>{
+ if(!audio.readyState)return;
+ audio.currentTime=Math.min(+$('seek').value,audio.duration-.1);
+ remember(true);clock();if(audio.paused)status('Paused')
+};
+$('pair').onclick=()=>{
+ if(pairStart!==null){
+  pairStart=null;showComparison(state.current);updatePair();audio.pause();return
+ }
+ const i=state.current,next=following(i);
+ if(!allowed(next)){requestCode(next,true);return}
+ audio.pause();audio.currentTime=0;pairStart=i;showComparison(i);updatePair();clock();play()
+};
+$('prev').onclick=()=>choose((state.current+11)%12);
+$('next').onclick=()=>choose(following(state.current));
+$('readButton').onclick=()=>setReading($('reading').hidden);
+$('choose').onclick=$('revisit').onclick=()=>jump('listHeading');
+$('back').onclick=show;
+function enlarge(two){
+ const i=two?compareFrom:state.current,j=following(i);
+ if(two&&!allowed(j)){requestCode(j,true);return}
+ const pane=$('bigArt');pane.replaceChildren();pane.classList.toggle('two',two);
+ write('bigTitle',two?'Two months at the gate':tracks[i].title);
+ for(const k of two?[i,j]:[i]){
+  const f=document.createElement('figure'),img=document.createElement('img'),c=document.createElement('figcaption');
+  img.src=tracks[k].image;img.alt=tracks[k].alt;c.textContent=tracks[k].month;
+  f.append(c,img);pane.append(f)
+ }
+ write('bigQuestion',tracks[i].question);$('bigQuestion').hidden=!two;
+ $('viewer').showModal();$('viewer').scrollTop=0
+}
+$('picture').onclick=()=>enlarge(false);$('viewPair').onclick=()=>enlarge(true);
+$('close').onclick=()=>$('viewer').close();
+function unlock(){
+ const input=$('code');
+ if(state.unlocked)return;
+ if(input.value!=='3072'){
+  input.setAttribute('aria-invalid','true');input.focus();input.select();
+  write('alert','That code doesn’t match. Check the four digits on page 99.');return
+ }
+ state.unlocked=true;input.value='';input.removeAttribute('aria-invalid');
+ write('alert','');write('news','All 12 tracks are open.');save();refresh();updatePair();
+ if(pending!==null)choose(pending,true);else jump('listHeading')
+}
+$('unlock').onclick=unlock;
+$('code').oninput=()=>{write('alert','');$('code').removeAttribute('aria-invalid')};
+$('code').onkeyup=e=>{if(e.key==='Enter')unlock()};
+window.addEventListener('pagehide',()=>{audio.pause();remember(true)});
+choose(state.current,false,'initial');
+if(state.unlocked)write('news','All 12 tracks are open.')
+})();
+</script>
+</body>
+</html>
