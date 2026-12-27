@@ -1,0 +1,549 @@
+<!doctype html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta name="theme-color" content="#fbf5e7">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="A day at the lake in twelve short readings. A listening companion to PIC Volume 03 by Eunju Song.">
+<title>Morning Mist on the Lake · Come Along · Audio Guide · Wren &amp; Reason</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--cream:#fbf5e7;--ivory:#fffdf7;--gold:#8a520f;--line:#d4c5a7;--lake:#16494d;--ink:#172f31;--muted:#475a57;--pale:#e5f0e9;--red:#8c2e21;--book:Georgia,"Times New Roman",serif;color:var(--ink);background:var(--cream);font:100%/1.45 "Segoe UI",Arial,sans-serif;-webkit-text-size-adjust:100%;text-size-adjust:100%;scroll-padding-block:1rem}
+*{box-sizing:border-box}
+[hidden]{display:none!important}
+body{margin:auto;max-width:73rem;padding:0 clamp(1rem,3vw,2rem);font-size:1.125rem}
+p,h1,h2,h3,figure,ol{margin:0}
+h1,h2,h3{font-family:var(--book);font-weight:normal;line-height:1.08;text-wrap:balance}
+h1{font-size:clamp(2.25rem,5.1vw,4.25rem);letter-spacing:-.035em}
+h2{font-size:clamp(1.95rem,3.45vw,2.65rem);letter-spacing:-.024em}
+p{overflow-wrap:anywhere;text-wrap:pretty}
+a,button,input,summary{color:inherit;font:inherit;cursor:pointer;min-height:52px;min-width:52px;touch-action:manipulation}
+a{color:var(--gold);font-weight:600;text-underline-offset:5px;display:inline-flex;align-items:center;justify-content:center}
+button,input{border:0;background:none;padding:0}
+button{display:flex;align-items:center;justify-content:center;gap:.5rem;border-radius:10px;font-weight:600}
+button:disabled{cursor:default}
+button:not(:disabled):active{transform:translateY(1px)}
+:focus-visible{outline:4px solid #165fb2;outline-offset:4px}
+svg{width:1.35em;height:1.35em;stroke:currentColor;stroke-width:1.9;fill:none;stroke-linecap:round;stroke-linejoin:round;flex:none}
+.filled{stroke:none;fill:currentColor}
+img{display:block}
+header,footer,.row,.brand,.tags,.entry,.state,.tab{display:flex;align-items:center;gap:.65rem}
+header,footer,.row{justify-content:space-between;flex-wrap:wrap}
+header{border-bottom:3px double #bca981;padding:.75rem 0;line-height:1.2}
+.brand{font:700 clamp(1.45rem,2.7vw,1.9rem)/1.14 var(--book);color:var(--lake);letter-spacing:-.03em;gap:.5rem}
+.brand .mark{mix-blend-mode:multiply;width:2.75rem;height:2.75rem;object-fit:contain;stroke:none}
+.series,.label{color:var(--gold);font-weight:600}
+.label{letter-spacing:.065em;text-transform:uppercase}
+.intro{margin:1.55rem 0 1.35rem}
+.intro .row{margin-top:.2rem;gap:.35rem}
+.intro nav{display:flex;align-items:center;gap:1.6rem}
+.panel{background:var(--ivory);border:1px solid var(--line);border-radius:1.1rem;box-shadow:0 4px 12px #53310e09}
+#playerCard{padding:clamp(1rem,2vw,1.5rem);display:grid;grid-template-columns:minmax(0,37%) minmax(0,1fr);align-items:center;gap:clamp(1.5rem,3.6vw,3rem)}
+#enlarge{position:relative;overflow:hidden;display:block;cursor:zoom-in;margin-inline:auto;max-width:100%;border-radius:.45rem}
+#art{width:100%;height:auto;max-height:33rem;object-fit:contain}
+#enlarge span{display:grid;place-items:center;background:var(--ivory);color:var(--lake);position:absolute;bottom:.65rem;right:.65rem;border-radius:50%;width:2.65rem;height:2.65rem;box-shadow:0 1px 8px #172f3122}
+#playing{min-width:0;padding-right:clamp(0px,1.5vw,1rem)}
+.tags{flex-wrap:wrap;gap:.35rem .8rem;color:var(--gold)}
+.tags span{display:inline-flex;align-items:center;gap:.45rem}
+#title{margin:.45rem 0 .8rem;font-size:clamp(2.1rem,3.9vw,3.15rem);overflow-wrap:anywhere}
+#prompt{border-top:1px solid var(--line);padding-top:1rem;margin-top:.25rem}
+#question{font:1.45rem/1.35 var(--book);color:var(--lake);max-width:44ch}
+#closer h3{font:600 1.15rem/1.2 "Segoe UI",Arial,sans-serif;color:var(--gold);margin-bottom:.35rem}
+#reflection{margin-bottom:.6rem}
+#folio{color:var(--muted)}
+#seek{width:100%;margin:0;display:block;accent-color:var(--lake);height:52px}
+#clock{font-variant-numeric:tabular-nums;color:var(--muted);line-height:1.2;margin-top:-.25rem;margin-bottom:1rem}
+.controls{display:grid;grid-template-columns:4.15rem minmax(0,1fr) 4.15rem;gap:.7rem}
+.controls button{min-height:66px;border:1.6px solid var(--lake);color:var(--lake)}
+.controls button:disabled{color:var(--muted);border-color:#9baca8;background:#f3f4ef}
+.primary,.controls .primary{background:var(--lake);color:white;border-color:var(--lake);font-size:1.35rem;padding:.65rem .8rem}
+.primary:not(:disabled):hover,.controls button:not(:disabled):hover{background:#0c363a;color:#fff}
+#status{color:var(--muted);margin-top:.75rem}
+#status.issue,#warning{color:var(--red);font-weight:600}
+#warning:not(:empty){margin-top:.75rem}
+#extra{display:flex;flex-wrap:wrap;gap:0 1.25rem;margin-top:.5rem;border-top:1px solid var(--line);padding-top:.4rem}
+.plain{color:var(--gold);text-decoration:underline;text-underline-offset:4px}
+#read[aria-expanded=true]{color:var(--lake)}
+#transcript{margin-top:.85rem;padding:clamp(1.3rem,3vw,2.4rem)}
+#words{max-width:53ch;margin:.8rem auto 0;font:1.5rem/1.56 var(--book)}
+#words p+p{margin-top:.75em}
+#transcript .row{max-width:51rem;margin:auto}
+#access{display:flex;align-items:center;justify-content:space-between;gap:1rem 2rem;flex-wrap:wrap;padding:1.3rem clamp(1rem,3vw,2rem);margin-top:1.35rem;background:#f5e8cb;border-block:1px solid var(--line)}
+#access h2{font:700 1.35rem/1.3 "Segoe UI",Arial,sans-serif;letter-spacing:0;color:#683d09}
+#access>div:first-child{flex:1;min-width:min(24rem,100%)}
+#access p{margin-top:.2rem}
+.entry{max-width:100%;flex-wrap:wrap}
+#code{width:8.3rem;min-height:58px;border:2px solid #78603e;border-radius:.5rem;text-align:center;font-size:1.5rem;letter-spacing:.13em;text-indent:.13em;background:var(--ivory);cursor:text}
+#code::placeholder{color:#645c4a;opacity:1}
+#unlock{min-height:58px;padding-inline:1.15rem;background:var(--gold)}
+#unlock:hover{background:#613708}
+#error{color:var(--red);font-weight:600}
+#opened{margin-top:1.15rem;font-weight:600;color:var(--lake);display:flex;align-items:center;gap:.5rem}
+#list{margin:2rem 0 1.6rem}
+#list .row{margin-bottom:.85rem}
+#count{font-weight:600;color:var(--lake)}
+#meter{display:grid;grid-template-columns:repeat(12,1fr);gap:4px;margin-top:.35rem;min-width:11rem}
+#meter span{background:#c7cebf;height:6px;border-radius:4px}
+#meter .done{background:var(--lake)}
+#tracks{padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:.85rem}
+.track{width:100%;height:100%;text-align:left;display:grid;grid-template-columns:5.4rem minmax(0,1fr);gap:.85rem;border-radius:.65rem;box-shadow:none;padding:.7rem;font-weight:400}
+.track:hover{background:#f7edd5;border-color:var(--gold)}
+.track[aria-current=true]{background:var(--pale);border-color:var(--lake);box-shadow:inset 0 0 0 2px var(--lake)}
+.track img{width:100%;height:auto;border-radius:.25rem}
+.track strong{display:block;font:700 1.35rem/1.17 var(--book);margin:.23rem 0;overflow-wrap:anywhere}
+.track .number{font-weight:600;color:var(--gold)}
+.state{color:var(--lake);font-weight:600;gap:.35rem;flex-wrap:wrap}
+.state svg{width:1em;height:1em}
+.track.locked .state{color:var(--muted)}
+#finished{margin:1.4rem 0;padding:1.65rem;background:var(--pale);border:1px solid #96b0a2;border-radius:1rem}
+#finished p{margin:.6rem 0}
+footer{border-top:3px double #bca981;padding:1rem 0;color:var(--muted)}
+footer a{gap:.4rem}
+dialog{border:0;padding:0;color:var(--ivory);background:#112c2e;max-width:96vw;max-height:98vh;border-radius:.75rem}
+dialog::backdrop{background:#0e2021e8}
+dialog .row{padding:.3rem .9rem}
+#closeArt{padding:0 .5rem;color:white}
+#large{width:auto;height:auto;max-width:94vw;max-height:82vh;max-height:82dvh;object-fit:contain;margin:auto}
+@media(max-width:68rem){#tracks{grid-template-columns:repeat(2,minmax(0,1fr))}.intro nav{gap:1.2rem}}
+@media(max-width:49rem){.intro{margin:1rem 0 .65rem}.intro .row{gap:0}.intro nav{width:100%;justify-content:space-between}.label{letter-spacing:.03em}
+#playerCard{grid-template-columns:minmax(0,1fr);gap:1rem}
+#art{max-height:clamp(14rem,33vh,23rem);width:auto;max-width:100%}
+#playing{padding:0}#question{font-size:1.34rem;margin-bottom:.2rem}
+#title{margin:.25rem 0 .5rem;font-size:2.05rem}
+.controls{grid-template-columns:3.55rem minmax(0,1fr) 3.55rem;gap:.55rem}
+.controls button{min-height:60px}
+#words{font-size:1.37rem}
+#tracks{grid-template-columns:minmax(0,1fr)}
+.track{grid-template-columns:5rem minmax(0,1fr)}
+#access{margin-top:1rem}
+#list{margin-top:1.55rem}
+#list .row>div{width:100%}#meter{width:100%}
+}
+@media(max-width:29.5rem){header{gap:.55rem}.brand{font-size:1.3rem;gap:.35rem}.brand .mark{width:2.1rem;height:2.1rem}.series{letter-spacing:-.035em}
+#extra{gap:0 .85rem}.plain{gap:.3rem}
+#access .entry{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr)}
+#code,#unlock{width:100%}
+}
+@media(max-width:23.5rem){body{padding:0 .75rem}.controls{grid-template-columns:52px minmax(0,1fr) 52px;gap:.4rem}.controls .primary{font-size:1.16rem;padding:.45rem;gap:.25rem}
+#access .entry{grid-template-columns:minmax(0,1fr)}
+#access>div{width:100%}.track{grid-template-columns:4.3rem minmax(0,1fr)}}
+@media(forced-colors:active){button{border:1px solid ButtonText}.track[aria-current=true]{outline:3px solid ButtonText}}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+<symbol id="play" viewBox="0 0 24 24"><path class="filled" d="M5 3 Q5 1 7 2 L22 11 Q24 12 22 13 L7 22 Q5 23 5 21Z"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path class="filled" d="M5 3H10V21H5ZM14 3H19V21H14Z"/></symbol>
+<symbol id="back" viewBox="0 0 24 24"><path class="filled" d="M4 4H7V20H4ZM8 12 20 4V20Z"/></symbol>
+<symbol id="forward" viewBox="0 0 24 24"><path class="filled" d="M17 4H20V20H17ZM16 12 4 4V20Z"/></symbol>
+<symbol id="lock" viewBox="0 0 24 24"><rect x="4" y="10" width="16" height="12" rx="2"/><path d="M7 10V7a5 5 0 0 1 10 0v3m-5 5v2"/></symbol>
+<symbol id="check" viewBox="0 0 24 24"><path d="m4 12 5 5L20 6" stroke-width="3"/></symbol>
+<symbol id="sun" viewBox="0 0 24 24"><path d="M6 15a6 6 0 0 1 12 0M2 15h20M6 19h12M12 3v2M3 7l2 2M21 7l-2 2"/></symbol>
+<symbol id="book" viewBox="0 0 24 24"><path d="M12 6Q7 3 2 5V20Q7 18 12 21Q17 18 22 20V5Q17 3 12 6V21"/></symbol>
+<symbol id="reset" viewBox="0 0 24 24"><path d="M3 3v6h6M3 9a9 9 0 1 1 1 8"/></symbol>
+</svg>
+<header id="top">
+ <div class="brand"><img class="mark" alt="" src="data:image/png;base64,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">Wren &amp; Reason</div>
+ <span class="series">PIC · Volume 03</span>
+</header>
+<main>
+ <div class="intro">
+  <p class="label">Come Along · Audio Guide</p>
+  <div class="row"><h1>Morning Mist on the Lake</h1><nav aria-label="Guide"><a href="#list">All tracks</a><a href="#access" id="jump">Book code</a></nav></div>
+ </div>
+ <noscript>Turn on JavaScript to use the audio guide.</noscript>
+ <section class="panel" id="playerCard" aria-labelledby="title">
+  <button id="enlarge" aria-label="Enlarge the picture" aria-haspopup="dialog">
+   <img id="art" src="img/illu_01.jpg" alt="" >
+   <span><svg aria-hidden="true" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7.5"/><path d="M10.5 7v7M7 10.5h7M16 16l5 5"/></svg></span>
+  </button>
+  <div id="playing">
+   <div class="tags"><strong id="number"></strong><span><svg aria-hidden="true"><use href="#sun"/></svg><span id="period"></span></span><span id="folio"></span></div>
+   <h2 id="title" tabindex="-1"></h2>
+   <audio id="player" preload="metadata"></audio>
+   <input type="range" id="seek" aria-label="Playback position" min="0" max="100" step="1" value="0">
+   <div id="clock" class="row"><span id="elapsed"></span><span id="remaining"></span></div>
+   <div class="controls">
+    <button id="prev" aria-label="Previous track"><svg aria-hidden="true"><use href="#back"/></svg></button>
+    <button class="primary" id="toggle"><svg aria-hidden="true"><use id="toggleIcon" href="#play"/></svg><span id="toggleText">Play</span></button>
+    <button id="next" aria-label="Next track"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+   </div>
+   <p role="status" aria-live="polite" id="status"></p>
+   <div id="extra">
+    <button id="read" class="plain" aria-expanded="false" aria-controls="transcript"><svg aria-hidden="true"><use href="#book"/></svg><span id="readText">Read along</span></button>
+    <button id="again" class="plain"><svg aria-hidden="true"><use href="#reset"/></svg>Start over</button>
+   </div>
+   <div id="prompt">
+    <div id="closer" hidden><h3>A closer look</h3><p id="reflection"></p></div>
+    <p id="question"></p>
+   </div>
+  </div>
+ </section>
+ <section class="panel" id="transcript" aria-labelledby="reading" hidden>
+  <div class="row"><h2 id="reading"></h2><button class="plain" id="hideText">Close text</button></div>
+  <div id="words"></div>
+ </section>
+ <p id="warning" role="status"></p>
+ <section id="access" aria-labelledby="accessTitle">
+  <div><h2 id="accessTitle">Tracks 01 and 02 are free.</h2>
+   <p>Find the four-digit code on the <strong>Come Along · Audio Guide</strong> page of your PIC · Volume 03 book. It’s on page 99.</p>
+  </div>
+  <div>
+   <div class="entry">
+    <input id="code" aria-label="Four-digit book code" inputmode="numeric" autocomplete="off" type="text" placeholder="Code" spellcheck="false" aria-describedby="error">
+    <button class="primary" id="unlock">Unlock</button>
+   </div><p id="error" role="alert"></p>
+  </div>
+ </section>
+ <p id="opened" role="status" hidden><svg aria-hidden="true"><use href="#check"/></svg>All 12 tracks are open.</p>
+ <section id="finished" hidden aria-labelledby="finishTitle">
+  <h2 id="finishTitle" tabindex="-1">A whole day by the lake</h2>
+  <p>You’ve heard all twelve readings. Which view would you like to linger over?</p>
+  <button class="primary" id="revisit">Choose a favorite</button>
+ </section>
+ <section id="list" aria-labelledby="listTitle">
+  <div class="row">
+   <h2 id="listTitle" tabindex="-1">A day in 12 tracks</h2>
+   <div><p id="count" aria-live="polite"></p><div id="meter" aria-hidden="true"></div></div>
+  </div>
+  <ol id="tracks"></ol>
+ </section>
+</main>
+<footer><span>By Eunju Song · Wren &amp; Reason</span><a href="#top">Back to top <span aria-hidden="true">↑</span></a></footer>
+<dialog id="picture" aria-labelledby="pictureTitle"><div class="row"><strong id="pictureTitle"></strong><button id="closeArt">Close <span aria-hidden="true">×</span></button></div><img id="large" alt=""></dialog>
+<script>
+"use strict";
+(() => {
+  const tracks = [
+  {
+    "title": "A Buoy in the Mist",
+    "time": "Dawn",
+    "alt": "A weathered red buoy in pale mist, with the rising sun to its left.",
+    "question": "Where does the gold of the sunrise reach the red of the buoy?",
+    "text": "There’s a spot of red out on the lake. I saw it before I could make out the trees. It’s an old buoy, with a little iron ring on top. The paint has worn away in patches, right down to the metal.\n\nJust below that ragged stripe of white, the water comes up to meet it. Over to the left, half a sun is showing through the mist. A few strokes of gold lead from there almost to our feet.\n\nI like the way the red looks in the water. It breaks up into little pieces, then comes together again.\n\nAnd now, across the lake, there’s a whole row of treetops where, a minute ago, I could see only gray.",
+    "reflection": "The buoy has a ring at the top. Look through it for a tiny piece of the morning sky.",
+    "duration": 61.392
+  },
+  {
+    "title": "Dew on the Reeds",
+    "time": "Sunrise",
+    "alt": "Clear drops hang from a green reed above the golden water.",
+    "question": "What would you see in a drop if you stood right beside it?",
+    "text": "A long green leaf bends out over the lake. Along its edge, the morning dew has gathered in a row of clear drops. Some so small they look like pinpricks of light. One drop hangs a good deal lower than the others. I keep thinking it will fall.\n\nA little breeze goes through the reeds, and there it is, still holding on. The feathery tops have caught the sun already. Down below, there’s a cool patch of green where the leaves cross one another.\n\nFrom here we can see a bit of the far shore through the reeds. It looks soft enough to rub away with a thumb. And right here, close enough to touch, that one drop has the whole bright morning in it.",
+    "reflection": "A single drop hangs beneath the leaf. Its lower edge is as round as the sun.",
+    "duration": 66.432
+  },
+  {
+    "title": "The Lakeside Bench",
+    "time": "Early morning",
+    "alt": "An empty wooden bench under amber leaves faces the hills across the lake.",
+    "question": "Which end of the bench would you choose while the wood is warm?",
+    "text": "Somebody had the right idea when they put this bench here. The tree leans out over the seat, and there’s a clear view all the way across the water.\n\nI’d take the end by the armrest. There’s a nice curve to it, just where a hand would go. The wood looks as if it’s had time to warm up. A little patch of sunshine falls on the path. Another one slips between the boards of the bench.\n\nOverhead, a few of the leaves have turned the color of honey. We could sit here until the shade reaches our shoes. From this spot, even the hills on the other side seem close. I think I’ll leave my watch in my pocket.",
+    "reflection": "Light slips through the spaces in the bench and lands in patches on the ground.",
+    "duration": 60.888
+  },
+  {
+    "title": "Two Wooden Oars",
+    "time": "Morning",
+    "alt": "A pair of wet oars rests against the side of a blue boat.",
+    "question": "Where would the sun catch the next falling drop?",
+    "text": "Two oars are leaning against the blue boat. Their handles stick up high above the rim. Down at the other end, the wide wooden blades are just touching the water. There’s a shine to wet wood that goes away as soon as it dries.\n\nRight now, the grain shows through in long brown lines from the handles to the tips. A drop rolls down one blade and hangs for a moment at the corner. Then it lets go. A little circle opens out beside the boat.\n\nThe tips of the reeds are bending this way. The oars lean the other way. There’s just enough room between them for a glimpse of open water and a good long look at where we might go.",
+    "reflection": "The rings below the blades spread farther across the water than the drops that made them.",
+    "duration": 65.64
+  },
+  {
+    "title": "A Trail of Foam",
+    "time": "Midmorning",
+    "alt": "A curved wake recedes toward a wooded point behind the boat.",
+    "question": "What shape would the wake make if the boat turned again?",
+    "text": "The little coil of rope at my elbow is sitting perfectly still. Everything on the other side of the boat is in motion. White spray comes curling up beside us.\n\nIf you look back over the stern, you can see the turn we made a little while ago. Our wake goes curving away toward that point of land with the trees. The waves are close together near the boat. Farther back, they roll out in long blue folds, with a thin line of sunlight along the top of each one.\n\nOut beyond the last wave, the lake is smooth again. A peach-colored cloud has settled into the water there. We’ve left a winding road behind us, and already the far end is disappearing.",
+    "reflection": "Follow a ridge of white foam back toward the point of land where the trees meet the water.",
+    "duration": 61.32
+  },
+  {
+    "title": "One White Sail",
+    "time": "Late morning",
+    "alt": "A sailboat casts a wavering reflection near the rocks.",
+    "question": "Which part of the sail stays white when the water moves?",
+    "text": "The sun is high now. I found a place on the rocks where we can see a sailboat out in the cove. There’s just enough wind to fill the big white sail. It makes such a neat triangle against the hills.\n\nThe little sail in front looks almost thin enough to see through. Between them, the mast stands straight as a pin. Now look below the boat. There’s the white sail all over again, stretched out on the water.\n\nA ripple runs across it, and the bottom of the sail comes loose. For a moment, there are scraps of white scattered all the way to the rocks. Then the water settles, and the boat has its other sail back again.",
+    "reflection": "Look for a place where the tall, straight mast turns into a row of short, uneven lines.",
+    "duration": 61.08
+  },
+  {
+    "title": "Shade on the Porch",
+    "time": "Noon",
+    "alt": "A woman on a shady porch looks up at a bright cloud above a field.",
+    "question": "Where will the shade fall as the cloud moves?",
+    "text": "There’s a good stretch of shade at the edge of this porch. A woman has found a seat there with her sleeves rolled up and her face turned toward the sky.\n\nOver the field, a white cloud is piling up in the blue. One side looks bright enough to make you squint. Underneath, it’s the soft gray of a dove.\n\nA woven shade hangs from the roof. The sun comes through in narrow stripes. Just beyond the porch, the blue hydrangeas lean out toward the light.\n\nI wonder how long it will take that cloud to cross the field. There’s room beside her on the boards. We could sit down and watch the edge of the shadow travel along the path.",
+    "reflection": "A little of the blue overhead has found its way into the flowers beside the porch.",
+    "duration": 61.2
+  },
+  {
+    "title": "Among the Lilies",
+    "time": "Early afternoon",
+    "alt": "A woman leans over water lilies as a dragonfly hovers nearby.",
+    "question": "Which glint caught your eye first, the flower or the wings?",
+    "text": "Something has caught the light above the lily pads.\n\nA dragonfly is hanging in the air, so still that you can see the fine spread of its wings. Down among the leaves, a woman rests her cheek in her hand.\n\nShe’s close enough to see right into the heart of the pale flower in front of her. A pink lily opens in the shade by her elbow. Its petals are a little darker at the tips.\n\nThe other flower is full of afternoon sun. Between two green pads, a narrow strip of water shines like a piece of gold ribbon.\n\nI was watching that little strip when the dragonfly caught my eye again. For just a second, its wings were gold, too.",
+    "reflection": "The dragonfly and the lily are almost the same color where the sunlight touches them.",
+    "duration": 61.92
+  },
+  {
+    "title": "Here Comes the Ferry",
+    "time": "Afternoon",
+    "alt": "A woman in a ribboned hat faces an approaching ferry.",
+    "question": "Would you rather watch the boat arrive or see the shore come closer?",
+    "text": "A woman in a straw hat has come down to the dock. There’s a ribbon tied in a bow at the back of the hat. I can see the ferry just over the brim. A few minutes ago, it was a white speck against the houses on the far shore. Now we can pick out the windows, the railings.\n\nWater curls away on either side of the bow. A little of that late afternoon sun slips in under the front of the boat and turns the spray to gold.\n\nThe rope around the post is waiting. So is the woman in the hat. I wonder if she’s about to go somewhere, or if somebody she loves is coming home.",
+    "reflection": "Follow the bright ribbon on the hat to the small red roofs across the water.",
+    "duration": 60.576
+  },
+  {
+    "title": "The Lantern and the Knot",
+    "time": "Late afternoon",
+    "alt": "A lantern and a folded net stand behind a knotted rope on wooden boards.",
+    "question": "What might the net’s shadow look like by lantern light?",
+    "text": "Here’s a piece of rope as thick as my wrist. It lies across the boards in a great big knot, with one end coming out on either side. I can almost feel those little fibers sticking out. The tops of the strands are the color of fresh straw. Down in the folds, the shadows are a deep, warm brown.\n\nBehind the rope, a fishing net is draped in loose folds. A lantern stands beside it. The low light catches the curve of the handle and the round belly of the glass.\n\nIt’s getting on toward evening. There’s still enough daylight to follow a strand around the knot, under the loop and out again. Soon, it’ll be time to reach for that handle.",
+    "reflection": "A small loop at the top of the lantern echoes the curve of the rope.",
+    "duration": 61.824
+  },
+  {
+    "title": "A Boat at Sunset",
+    "time": "Sunset",
+    "alt": "An empty rowboat floats by a post under an orange sky.",
+    "question": "If you could keep one color from this sunset, which would you choose?",
+    "text": "The boat is in for the night. Somebody has tied it to a post and left a little slack in the line. There’s a gentle dip in the rope between the boat and the dock.\n\nOn the other side of the lake, the sun is slipping behind a purple ridge. A path of orange comes across the water.\n\nThe empty seat inside the boat has just a touch of that color along one edge. The rest of the wood is going dark.\n\nI like to watch the two boats at this hour. The one on top hardly moves. The one underneath keeps rocking, stretching out a little farther every time a ripple goes by.",
+    "reflection": "A loose curve of rope hangs between the bow and the post. The painted boat barely stirs.",
+    "duration": 61.656
+  },
+  {
+    "title": "The Upstairs Landing",
+    "time": "Dusk",
+    "alt": "The last light falls through lace curtains onto an empty stair landing.",
+    "question": "Where would the last square of light go as the sun slips away?",
+    "text": "From that little landing in the evening, you can see the last of the sky through the lace curtains. The sun has gone down. The treetops outside have turned dark, and there’s a strip of pink above them.\n\nA little of that pink has found its way indoors. It runs along the top of the railing. It lights up the round cap on the post.\n\nAnd there on the floor, the window has laid out a few squares of light.\n\nThis morning, we watched a bit of gold spread across the lake. Now there’s just enough of it left to shine on the boards under our feet.",
+    "reflection": "Follow the line of the banister to the last step. There’s still a patch of light on the floor.",
+    "duration": 60.096
+  }
+];
+  const $ = id => document.getElementById(id);
+  const put = (id, text) => {$(id).textContent = text};
+  const key = "wren.pic.vol03.audio.v1";
+  const num = i => String(i + 1).padStart(2, "0");
+  const imagePath = i => "img/illu_" + num(i) + ".jpg";
+  const fmt = s => Math.floor(s/60) + ":" + String(Math.floor(s%60)).padStart(2,"0");
+  const clamp = (v,max) => Math.max(0, Math.min(Number(v)||0,max));
+  const jump = (el, target=el) => {
+    target.focus();
+    el.scrollIntoView({block:"start"});
+  };
+  let saved = {};
+  try { saved = JSON.parse(localStorage.getItem(key)) || {}; } catch {}
+  let open = saved.open === true;
+  const allowed = i => Number.isInteger(i) && i>=0 && i<tracks.length && (i<2 || open);
+  let current = allowed(saved.current) ? saved.current : 0;
+  let pending = null, active = false;
+  const done = tracks.map((_,i) => allowed(i) && saved.done?.[i] === true);
+  const times = tracks.map((track,i) => allowed(i) ? clamp(saved.times?.[i],track.duration) : 0);
+  const countDone = () => done.filter(Boolean).length;
+  const elapsed = () => times[current];
+  const duration = () => tracks[current].duration;
+  const save = () => {
+    try { localStorage.setItem(key,JSON.stringify({open,current,done,times})); }
+    catch { put("warning","Your place can only be kept while this page stays open."); }
+  };
+  const say = (s,error=false) => {
+    $("status").classList.toggle("issue",error);
+    put("status",s);
+  };
+  const showText = show => {
+    $("transcript").hidden = !show;
+    $("read").setAttribute("aria-expanded",String(show));
+    put("readText",show ? "Hide text" : "Read along");
+  };
+  const setActive = state => {
+    active = state;
+    const action = active ? "Pause" : "Play";
+    $("toggleIcon").setAttribute("href",active ? "#pause" : "#play");
+    put("toggleText",action);
+    $("toggle").setAttribute("aria-label",action+" track "+num(current));
+  };
+  const progress = () => {
+    const max=duration();
+    const s=clamp(elapsed(),max);
+    $("seek").max = Math.ceil(max);
+    $("seek").value = s>=max ? Math.ceil(max) : Math.floor(s);
+    const left = "" + fmt(Math.ceil(max-s)) + " left";
+    put("elapsed",fmt(s));
+    put("remaining",left);
+    $("seek").setAttribute("aria-valuetext",fmt(s)+" elapsed, "+left);
+  };
+  function refresh() {
+    $("access").hidden = open;
+    $("jump").hidden = open;
+    $("opened").hidden = !open;
+    put("count",countDone()+" of 12 heard");
+    $("finished").hidden = countDone()!==tracks.length;
+    $("prev").disabled = current===0;
+    $("next").disabled = current===tracks.length-1;
+    $("next").setAttribute("aria-label",!open && current===1 ? "Unlock the next track" : "Next track");
+    tracks.forEach((t,i)=>{
+      const b=$("track"+i), locked=!allowed(i);
+      b.classList.toggle("locked",locked);
+      if(i===current) b.setAttribute("aria-current","true"); else b.removeAttribute("aria-current");
+      const state = locked ? "Book code" : done[i] ? "Heard" : i<2 ? "Free" : "Open";
+      const symbol = locked ? "lock" : done[i] ? "check" : "play";
+      b.querySelector("use").setAttribute("href","#"+symbol);
+      b.querySelector(".badge").textContent=state;
+      $("meter").children[i].classList.toggle("done",done[i]);
+    });
+  }
+  function finish() {
+    const justFinished = !done[current];
+    times[current]=duration();
+    done[current]=true;
+    setActive(false);
+    save(); refresh(); progress();
+    say("Track "+num(current)+" is over. Play it again or choose another view.");
+    if(justFinished && countDone()===tracks.length) jump($("finished"),$("finishTitle"));
+  }
+    const audio = $("player");
+  let serial=0;
+  function stop(){
+    serial++;
+    if(active && Number.isFinite(audio.duration)) times[current]=audio.currentTime;
+    audio.pause(); setActive(false); progress();save();
+  }
+  function seek(s){
+    const seconds=clamp(s,duration());
+    times[current]=seconds;
+    if(Number.isFinite(audio.duration)) audio.currentTime=seconds;
+    progress();save();
+  }
+  function unavailable(){
+    stop();showText(true);
+    say("Audio is unavailable. Read along below or press Play to try again.",true);
+  }
+  function play(){
+    if(elapsed()>=duration()-.01) seek(0);
+    const token=++serial;
+    if(audio.error) audio.load();
+    if(Number.isFinite(audio.duration) && Math.abs(audio.currentTime-elapsed())>.1) audio.currentTime=elapsed();
+    setActive(true);
+    say("Opening track "+num(current)+"…");
+    audio.play().then(()=>{
+      if(token===serial) say("Playing track "+num(current)+".");
+    }).catch(()=>{if(token===serial)unavailable()});
+  }
+  function prepare() {
+    const track=current;
+    audio.src="audio/track_"+num(track)+".mp3";
+    audio.onloadedmetadata=()=>{
+      if(current===track && Number.isFinite(audio.duration)){
+        tracks[track].duration=audio.duration;
+        if(elapsed()>0) audio.currentTime=elapsed();
+        progress();
+      }
+    };
+    audio.ontimeupdate=()=>{
+      if(current===track && active && Number.isFinite(audio.duration)){
+        times[track]=audio.currentTime;
+        progress();save();
+      }
+    };
+    audio.onended=()=>{if(current===track && audio.ended)finish()};
+    audio.onpause=()=>{if(active && audio.paused && !audio.ended){stop();say("Paused. Press Play to continue.")}};
+    audio.onerror=()=>{if(active && current===track)unavailable()};
+  }
+
+  function select(i,move=true) {
+    if(!allowed(i)) {
+      if(active){stop();say("Paused. Press Play when you’re ready.")}
+      pending=i;
+      $("code").setAttribute("aria-invalid","false");
+      put("error","");
+      jump($("access"),$("code"));
+      return;
+    }
+    pending=null;
+    if(!move || i!==current) {
+      if(move) stop();
+      current=i;
+      const t=tracks[i];
+      if(elapsed()>=duration()) times[i]=0;
+      $("art").src=imagePath(i);
+      $("art").alt=t.alt;
+      put("number","Track "+num(i));
+      put("period",t.time);
+      put("folio","Page "+(11+i*4));
+      put("title",t.title);
+      $("closer").hidden=!t.reflection;
+      put("reflection",t.reflection||"");
+      put("question",t.question);
+      put("reading","Track "+num(i)+" · "+t.title);
+      const body=$("words");
+      body.replaceChildren();
+      t.text.split(/\n+/).forEach(block => {
+        const p = document.createElement("p"); p.textContent=block.trim(); body.append(p);
+      });
+      showText(false); setActive(false);
+      refresh(); save(); progress(); prepare();
+      say(elapsed()>0 ? "Press Play to return to your place." : "Press Play to hear the reading.");
+    }
+    if(move) jump($("playerCard"),$("title"));
+  }
+  function unlock() {
+    if($("code").value.trim()!=="3036") {
+      $("code").setAttribute("aria-invalid","true");
+      $("code").select();
+      put("error","That code didn’t match. Try the four digits on page 99.");
+      return;
+    }
+    $("code").value="";
+    $("code").removeAttribute("aria-invalid");
+    put("error","");
+    open=true;
+    save();refresh();
+    if (pending!==null) {
+      const i=pending;pending=null;select(i);
+      say("All 12 tracks are open. Press Play to listen.");
+    } else jump($("list"),$("listTitle"));
+  }
+  tracks.forEach((t,i) => {
+    const li=document.createElement("li"), b=document.createElement("button");
+    b.className="track panel";b.id="track"+i;
+    b.innerHTML='<img alt=""><span><span class="number"></span><strong></strong><span class="state"><svg aria-hidden="true"><use/></svg><span class="badge"></span></span></span>';
+    b.querySelector("img").src=imagePath(i);
+    b.querySelector(".number").textContent=num(i)+" · "+t.time;
+    b.querySelector("strong").textContent=t.title;
+    b.onclick=()=>select(i);
+    li.append(b);$("tracks").append(li);
+    $("meter").append(document.createElement("span"));
+  });
+  $("code").onkeydown=e=>{if(e.key==="Enter")unlock()};
+  $("unlock").onclick=unlock;
+  $("jump").onclick=()=>{pending=null};
+  $("read").onclick=()=>{showText($("transcript").hidden);if(!$("transcript").hidden)$("read").scrollIntoView({block:"start"})};
+  $("hideText").onclick=()=>{showText(false);jump($("playerCard"),$("read"))};
+  $("enlarge").onclick=()=>{
+    $("large").src=$("art").src;
+    $("large").alt=$("art").alt;
+    put("pictureTitle",tracks[current].title);
+    $("picture").showModal();
+  };
+  $("closeArt").onclick=()=>$("picture").close();
+  $("revisit").onclick=()=>jump($("list"),$("listTitle"));
+  $("toggle").onclick=()=>{if(active){stop();say("Paused. Press Play when you’re ready.")}else play()};
+  $("prev").onclick=()=>select(current-1);
+  $("next").onclick=()=>select(current+1);
+  $("seek").oninput=()=>seek(Number($("seek").value));
+  $("again").onclick=()=>{stop();seek(0);say("Back at the beginning. Press Play to listen.")};
+  window.addEventListener("pagehide",()=>{stop();save()});
+  select(current,false);
+})();
+
+</script>
+</body>
+</html>
