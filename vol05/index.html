@@ -1,0 +1,485 @@
+<!doctype html>
+<html lang="en-US" translate="no">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow,noarchive">
+<meta name="referrer" content="no-referrer">
+<meta name="theme-color" content="#fbf5e7">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' data:; media-src 'self'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; connect-src 'none'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="description" content="Hear a potter tell the story of a blue bowl in twelve illustrated visits. The first two tracks are free.">
+<title>Hands at the Pottery Wheel · Come Along · Audio Guide · Wren &amp; Reason</title>
+<link rel="icon" href="data:,">
+<style>
+:root{--ink:#2c241c;--gold:#8a520f;--brown:#643805;--cream:#fbf5e7;--card:#fffdf8;--line:#d7bd93;--glaze:#155757;--leaf:#e7f2ee;--honey:#f7e7c9;--alert:#8c281b;--focus:#155498;--serif:Georgia,"Times New Roman",serif;font-size:100%;background:var(--cream);color:var(--ink);-webkit-text-size-adjust:100%;text-size-adjust:100%}
+*{box-sizing:border-box}
+body{margin:0 auto;padding:0 clamp(12px,3vw,36px);max-width:1112px;font:1.1875rem/1.48 "Segoe UI",Arial,sans-serif;overflow-wrap:anywhere}
+[hidden]{display:none!important}
+h1,h2,p,ol{margin:0}
+h1,h2{font:700 clamp(1.7rem,3.35vw,2.35rem)/1.12 var(--serif);letter-spacing:-.025em;text-wrap:balance}
+h1{font-size:clamp(2.05rem,5vw,3.65rem)}
+p{text-wrap:pretty}
+svg{width:26px;height:26px;display:block;flex:none;fill:currentColor}
+button,input,summary{min-width:52px;min-height:54px;font:inherit;color:inherit;touch-action:manipulation}
+button,summary{display:inline-flex;align-items:center;justify-content:center;gap:10px;font-weight:bold;line-height:1.25;cursor:pointer;padding:10px 14px;border:2px solid var(--gold);border-radius:10px;background:var(--card);color:var(--brown)}
+button:hover:not(:disabled),summary:hover{background:var(--honey)}
+button:disabled{cursor:default;color:#695b49;border-color:var(--line);background:#f3ede1}
+button.primary{background:var(--gold);color:white}
+button.primary:hover:not(:disabled){background:var(--brown)}
+button:focus-visible,input:focus-visible,summary:focus-visible{outline:4px solid var(--focus);outline-offset:3px}
+[tabindex="-1"]:focus{outline:0}
+header,footer,.row,.brand,.tools,.clock,.meta,.heading,.quick,.digits,.tag,.face,.state{display:flex;align-items:center;gap:12px}
+header,footer,.row,.meta,.clock,.heading,.quick{justify-content:space-between}
+header,footer,.row,.meta,.heading,.quick,.digits{flex-wrap:wrap}
+header{border-bottom:3px double var(--line);padding:12px 0 10px;gap:6px}
+.brand{font:700 clamp(1.22rem,2.65vw,1.8rem)/1.1 var(--serif);color:var(--brown);letter-spacing:-.03em;gap:6px}
+.brand img{width:48px;height:48px;mix-blend-mode:multiply}
+.series,.cap,.meta,.label,.state,.clock,.page,footer,#count,.voiceNote{font-size:1.125rem}
+.series,.cap,.meta,.label,.page{color:var(--gold);font-weight:700}
+.intro{padding:clamp(17px,2.7vw,30px) 0 clamp(18px,2.2vw,25px)}
+.cap{letter-spacing:.045em;margin-bottom:5px}
+.board{padding:clamp(16px,2.6vw,30px);background:var(--card);border:1px solid var(--line);border-radius:14px;box-shadow:0 4px 0 #e9dabc}
+#desk{display:grid;grid-template-columns:minmax(0,43fr) minmax(0,57fr);gap:clamp(20px,3vw,36px);align-items:center}
+#picture{background:white;border:1px solid var(--line);border-radius:5px;position:relative;overflow:hidden;padding:0;width:100%;box-shadow:0 3px 7px #55391111}
+#art{display:block;width:100%;height:clamp(345px,37vw,440px);object-fit:contain;transform:scale(1.22)}
+.zoom{position:absolute;bottom:8px;right:8px;width:52px;height:52px;border-radius:50%;border:2px solid var(--gold);background:var(--card);display:grid;place-items:center}
+#picture:hover .zoom{background:var(--honey)}
+.meta{gap:4px 14px}
+#title{margin:6px 0 22px}
+.tools{gap:12px}
+.tools button{min-height:60px;width:62px}
+#toggle{flex:1;font-size:1.4375rem}
+#seek{display:block;cursor:pointer;width:100%;padding:0;margin:4px 0 0;accent-color:var(--glaze)}
+.clock{font-variant-numeric:tabular-nums;gap:6px;line-height:1.25;margin-top:-3px}
+#status,#count,#news{color:var(--glaze);font-weight:700}
+#status{text-align:center}
+#left{text-align:right}
+#cue{font:1.45rem/1.35 var(--serif);border-left:4px solid var(--glaze);padding:12px 15px;background:var(--leaf);border-radius:0 9px 9px 0;margin:23px 0 18px}
+.quick{gap:10px}
+.quick button{flex:1;padding-inline:9px}
+#readButton[aria-expanded=true]{background:var(--honey)}
+#reading{margin-top:22px;border-top:1px solid var(--line);padding:23px 0 5px}
+.script{font:1.43rem/1.54 var(--serif);max-width:67ch;margin-inline:auto}
+.script p+p{margin-top:1em}
+.script h2{font-size:1.8rem;margin-bottom:12px}
+.voiceNote{margin-top:18px;color:var(--brown)}
+#finish,#bonus,.catalog{margin-top:30px}
+#finish{background:var(--leaf);border-color:var(--glaze)}
+#finish p{margin:8px 0 18px}
+#news:not(:empty),#warning,#error:not(:empty){margin-top:16px}
+#news{text-align:center}
+#error,#warning,#alert{color:var(--alert);font-weight:700}
+#bonus{display:grid;grid-template-columns:minmax(0,1fr) auto;align-items:center;gap:0 24px;background:var(--honey);border-radius:13px;padding:clamp(17px,2.3vw,26px)}
+#bonus h2{font-size:1.75rem;color:var(--brown);margin-bottom:7px}
+#where{margin-top:6px}
+.entry{padding-block:6px}
+#code{border:2px solid var(--gold);border-radius:8px;background:white;padding:3px 9px;width:7.2em;letter-spacing:.18em;font-weight:bold;color:var(--ink);text-align:center}
+#code[aria-invalid=true]{border-color:var(--alert)}
+.digits{margin-top:5px;gap:10px}
+#alert{grid-column:1/-1}
+#alert:not(:empty){padding-top:12px}
+.heading{gap:6px}
+#count{font-variant-numeric:tabular-nums}
+progress{display:block;width:100%;height:14px;border:0;border-radius:8px;background:#e1d4bc;margin:13px 0;accent-color:var(--glaze)}
+progress::-webkit-progress-bar{background:#e1d4bc;border-radius:8px}
+progress::-webkit-progress-value{background:var(--glaze);border-radius:8px}
+progress::-moz-progress-bar{background:var(--glaze);border-radius:8px}
+#trackList{list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;padding:0;margin-top:20px}
+.track{background:var(--card);border-radius:12px;border:1px solid var(--line);overflow:hidden;display:flex;flex-direction:column}
+.track:has([aria-current=true]){border-color:var(--glaze);box-shadow:0 0 0 2px var(--glaze)}
+.pick{border:0;color:var(--ink);font-weight:normal;text-align:left;width:100%;justify-content:flex-start;gap:14px;padding:16px 12px;flex:1}
+.pick:focus-visible,.track summary:focus-visible{outline-offset:-5px}
+.thumb{background:white;border:1px solid #dfccb0;border-radius:6px;width:31%;max-width:104px;aspect-ratio:1/1.12;overflow:hidden;display:block;flex:none}
+.thumb img{width:100%;height:100%;object-fit:cover;transform:scale(1.11)}
+.side{flex:1}
+.trackTitle{display:block;font:700 1.4rem/1.13 var(--serif);letter-spacing:-.015em;margin:5px 0 8px}
+.state{color:var(--glaze);gap:6px;font-weight:700}
+.state svg{width:20px;height:20px}
+[data-locked=true] .state{color:var(--brown)}
+.track summary{display:flex;border:0;border-top:1px solid var(--line);width:100%;border-radius:0;font-size:1.125rem;padding:10px 8px;justify-content:flex-start}
+summary::-webkit-details-marker{display:none}
+summary:before{content:"+";font:700 1.45rem/1 Arial,sans-serif}
+details[open] summary:before{content:"−"}
+.track:has(details[open]){grid-column:1/-1}
+.track:has(details[open]) .thumb{max-width:86px}
+.track .script{padding:0 20px 22px}
+.line{font-weight:700;color:var(--glaze);margin-top:14px}
+footer{border-top:3px double var(--line);padding:20px 0 30px;margin-top:30px;color:var(--brown)}
+dialog{width:min(96vw,820px);max-width:96vw;max-height:96dvh;border-radius:14px;padding:15px;background:white;color:var(--ink);border:2px solid var(--gold)}
+dialog::backdrop{background:#2c241cbd}
+dialog h2{font-size:1.6rem;flex:1}
+dialog img{display:block;width:100%;max-height:72dvh;object-fit:contain}
+@media(max-width:970px){
+ #trackList{grid-template-columns:repeat(2,minmax(0,1fr))}
+ #desk{grid-template-columns:minmax(0,39fr) minmax(0,61fr)}
+ #art{height:clamp(280px,34vw,340px);transform:scale(1.15)}
+ #bonus{grid-template-columns:1fr;gap:12px}
+}
+@media(max-width:710px){
+ #desk{grid-template-columns:1fr;gap:18px}
+ #art{height:clamp(200px,56vw,320px);transform:scale(1.21)}
+ #title{margin:5px 0 16px}
+ #cue{margin:18px 0 14px;font-size:1.34rem}
+ #trackList{grid-template-columns:1fr}
+ .brand img{width:39px;height:39px}
+ .tools{gap:9px}
+ .tools button{width:56px;min-height:56px}
+ #toggle{font-size:1.3rem}
+ .quick button{font-size:1.125rem;min-width:min(100%,134px);padding-inline:6px}
+ .intro{padding-block:16px}
+ .cap{font-size:1.125rem}
+ .entry{padding:0}
+ #code{width:6.8em}
+ #bonus,.catalog,#finish{margin-top:24px}
+ .script{font-size:1.35rem}
+ .pick{padding:12px}
+ .thumb{max-width:96px}
+}
+@media(max-width:365px){
+ .tools{gap:7px}
+ .tools button{width:52px;padding-inline:8px}
+ .clock{flex-wrap:wrap}
+ .quick button{min-width:100%}
+ #toggle{font-size:1.25rem;gap:5px}
+ .thumb{width:26%}
+ .meta{display:block}
+ #bookPage{display:block}
+ #code{width:6em}
+}
+</style>
+</head>
+<body>
+<svg aria-hidden="true" style="position:absolute;width:0;height:0">
+ <symbol id="play" viewBox="0 0 24 24"><path d="M5 3 21 12 5 21Z"/></symbol>
+ <symbol id="pause" viewBox="0 0 24 24"><path d="M5 3h5v18H5zM14 3h5v18h-5z"/></symbol>
+ <symbol id="previous" viewBox="0 0 24 24"><path d="M4 3h3v18H4zM8 12 20 3v18z"/></symbol>
+ <symbol id="forward" viewBox="0 0 24 24"><path d="M17 3h3v18h-3zM16 12 4 3v18z"/></symbol>
+ <symbol id="lock" viewBox="0 0 24 24"><path d="M5 10h14v11H5zM8 10V7a4 4 0 0 1 8 0v3" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round" fill="none"/></symbol>
+ <symbol id="check" viewBox="0 0 24 24"><path d="m3 12 6 6L21 5" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></symbol>
+ <symbol id="zoom" viewBox="0 0 24 24"><g stroke="currentColor" stroke-width="2" stroke-linecap="round" fill="none"><circle cx="10" cy="10" r="7.5"/><path d="M16 16l6 6M6.5 10h7M10 6.5v7"/></g></symbol>
+</svg>
+<header>
+ <div class="brand"><img alt="" width="48" height="48" src="data:image/png;base64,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">Wren &amp; Reason</div>
+ <span class="series">PIC · Volume 05</span>
+</header>
+<main>
+ <div class="intro">
+  <p class="cap">Come Along · Audio Guide</p>
+  <h1>Hands at the Pottery Wheel</h1>
+ </div>
+ <section class="board" id="now" aria-labelledby="title">
+  <div id="desk">
+   <button id="picture" type="button" aria-label="Enlarge picture" aria-haspopup="dialog"><img id="art" alt="" src="img/illu_01.jpg"><span class="zoom"><svg aria-hidden="true"><use href="#zoom"/></svg></span></button>
+   <div>
+    <div class="meta"><span id="number"></span><span id="bookPage"></span></div>
+    <h2 id="title" tabindex="-1" aria-live="polite" aria-atomic="true"></h2>
+    <div class="tools">
+     <button id="prev" type="button" aria-label="Previous track" title="Previous track"><svg aria-hidden="true"><use href="#previous"/></svg></button>
+     <button id="toggle" class="primary" type="button"><svg aria-hidden="true"><use id="symbol" href="#play"/></svg><span id="toggleText">Play</span></button>
+     <button id="next" type="button" aria-label="Next track" title="Next track"><svg aria-hidden="true"><use href="#forward"/></svg></button>
+    </div>
+    <input type="range" id="seek" value="0" min="0" max="100" step="1" aria-label="Playback position">
+    <div class="clock"><span id="elapsed">0:00</span><span id="status" role="status" aria-live="polite">Ready</span><span id="left"></span></div>
+    <p id="cue"></p>
+    <div class="quick">
+     <button id="readButton" type="button" aria-expanded="false" aria-controls="reading">Read along</button>
+     <button id="choose" type="button">All 12 tracks</button>
+    </div>
+   </div>
+  </div>
+  <p class="voiceNote">Uses an English voice on your device. Listening times are estimates.</p>
+  <p id="error" role="alert"></p>
+  <div id="reading" hidden><div class="script" id="spoken"></div></div>
+ </section>
+ <section class="board" id="finish" aria-live="polite" hidden>
+  <h2>A bowl of your own</h2>
+  <p>You’ve heard all twelve stories. Where would you put this blue bowl at home?</p>
+  <button id="revisit" type="button">Choose a favorite</button>
+ </section>
+ <p id="news" role="status" aria-live="polite"></p>
+ <section id="bonus" aria-labelledby="bonusTitle">
+  <div>
+   <h2 id="bonusTitle">Two free tracks</h2>
+   <p id="offer">Listen to tracks 01 and 02 for free. Your book code opens all 12.</p>
+   <p id="where">Find the four-digit code on page 99, “Come Along · Audio Guide,” in your PIC Volume 05 book.</p>
+  </div>
+  <div class="entry">
+   <label class="label" for="code">Book code</label>
+   <div class="digits">
+    <input id="code" inputmode="numeric" pattern="[0-9]{4}" autocomplete="off" spellcheck="false" aria-describedby="where alert">
+    <button type="button" class="primary" id="unlock">Unlock</button>
+   </div>
+  </div>
+  <p id="alert" role="alert"></p>
+ </section>
+ <section class="catalog" aria-labelledby="listHeading">
+  <div class="heading"><h2 tabindex="-1" id="listHeading">At the potter’s wheel</h2><span id="count"></span></div>
+  <progress id="meter" value="0" max="12" aria-labelledby="count"></progress>
+  <p>Choose a track and tap Play. Nothing plays automatically.</p>
+  <ol id="trackList"></ol>
+ </section>
+ <p id="warning" role="status" hidden>Your browser can keep your place for this visit only.</p>
+ <noscript>Please turn on JavaScript to use the audio guide.</noscript>
+</main>
+<footer><span>Wren &amp; Reason · Eunju Song</span><button id="back" type="button">Back to player</button></footer>
+<dialog id="viewer" aria-labelledby="bigTitle"><div class="heading"><h2 id="bigTitle"></h2><button id="close" type="button">Close</button></div><img alt="" id="bigArt"></dialog>
+<script>
+(()=>{
+'use strict';
+const tracks=[{"title": "A Handful of Clay", "look": "Look for the crease between the thumbs.", "script": "The clay is cool enough to make me tuck my fingers under it. I turn it over, and there’s the little valley my thumbs left behind. I haven’t even sat down at the wheel yet, and there’s my first mark.\nWhen I was new at this, I used to weigh every lump. I had a little kitchen scale with a needle that wobbled. These days, I just cup my hands like this. There’s room for a bowl big enough to hold a peach, sliced up, with a little cream.\nI lay the clay on the table. A fine gray line stays in the crease of my hand. I rinse it off, but I can still feel the weight of the clay.", "alt": "Two hands cup a lump of gray clay. A blue-striped cloth rests beside them.", "image": "img/illu_01.jpg", "time": 67}, {"title": "Press and Fold", "look": "Look for the fold that curls under the clay.", "script": "I used to count each push. Now I go by the creak in the floorboard. It comes just as I lean forward. A friend once offered to fix that board for me. I told him I’d miss the company.\nI press with the heels of my hands and rock the clay back toward me. A soft fold curls under at the bottom. I give it another push. The stiff places take a little longer to come around, especially on a cold morning.\nThere’s a cup of water at my elbow and a towel right where I like it. By the time the sun reaches the flowers on the windowsill, that lump is ready for the wheel.", "alt": "The potter folds clay on a wooden bench, with bowls and a jar of tools by the window.", "image": "img/illu_02.jpg", "time": 64}, {"title": "Finding Center", "look": "Look for the low mound on the spinning wheel.", "script": "The wheel turns, but the very top of the mound hardly seems to move. That’s the spot I watch while the rest goes around. You can get quite a view of the world from a stool this low.\nAt first the clay gives my palm a little nudge on every turn. I bring my elbows in close. My hands are wet, and I can feel the clay sliding along the whole length of my little finger.\nThere. The nudge has gone. I always give it another turn or two just for the pleasure of feeling that smooth, steady glide. Now I can let go, and the mound stays right where I put it.", "alt": "Among scenes of making a blue bowl, the potter leans over a small mound in the center of a wheel.", "image": "img/illu_03.jpg", "time": 63}, {"title": "Opening the Clay", "look": "Look for a thumb making room in the middle.", "script": "My thumb goes in just a little way. I stop to look. Already there’s a place where a spoonful of water could sit. This is the part that always takes me back to the beach.\nWe’d make a little hollow in the wet sand with the heel of a bare foot. As soon as we stepped away, a puddle would gather there. I could spend a whole afternoon making those puddles.\nHere on the wheel, I get to decide how deep this hollow will be. I leave some clay underneath for the bottom of the bowl. I widen the opening a little, and the water spreads out in a thin, shining circle.", "alt": "A thumb presses into a lump of clay above smaller scenes of shaping and glazing a bowl.", "image": "img/illu_04.jpg", "time": 62}, {"title": "Raising the Walls", "look": "Look for the fingers just inside the bowl.", "script": "I slip one hand inside the bowl. My other hand can feel it through the clay, the way you feel a hand through a mitten. My fingers start close to the bottom, with a good bit of clay between them.\nI move up slowly as the wheel goes around. See those fine lines on the outside? I could follow one with a fingernail, all the way around and back again. My hands leave a new one each time they rise.\nI thought I’d make this bowl quite tall today. But I like the way it’s opening out. I can just see a spoon resting against that side, with its handle sticking out.", "alt": "One hand reaches into a wide bowl while the other supports the wall from outside.", "image": "img/illu_05.jpg", "time": 62}, {"title": "Around the Rim", "look": "Look for the long curve of the blue rim.", "script": "I let the rim slide under a damp fingertip. A bumpy spot goes by once, then twice. On the third turn I can barely feel it. I could stay here all morning fussing with that one little spot.\nI keep an old blue bowl on the shelf for company. Its rim dips just a bit on one side. Every time I set that bowl on the table, I turn the dip toward me. My thumb fits there so nicely.\nI take my hand away and let this new bowl go around by itself. A strip of window light travels along the rim. There’s a tiny dip in this one, too. I think I’ll keep it.", "alt": "Several views of the potter at work lead to a blue bowl with a gently curved rim beside a striped towel.", "image": "img/illu_06.jpg", "time": 64}, {"title": "Trimming the Foot", "look": "Look for a ribbon of clay curling off the tool.", "script": "The bowl is upside down now. My little loop peels off a long ribbon, and a ring begins to show. That ring is where the bowl will stand.\nI like to watch the ribbon drop. Sometimes it falls in a loose pile. Sometimes it winds itself up like a shaving from the pencil sharpener we had on the kitchen wall. When the clay is just right, the ribbon will go on and on before it breaks.\nI set the tool down and brush a few crumbs off the ring. Then I turn the bowl right side up on a flat board. There’s a little shadow underneath it now, just wide enough to let the light through.", "alt": "A loop tool lifts a thin curl of clay from the base of an upside-down bowl.", "image": "img/illu_07.jpg", "time": 64}, {"title": "A Place to Dry", "look": "Look for the pale bowl on the wooden shelf.", "script": "I leave a little space between bowls. In the morning the sunny side is often a shade lighter. I turn that side toward the room. You might think there’s very little to do while a bowl is drying.\nBy lunchtime I’ve usually walked past that shelf a dozen times. Once to put a brush away. Once to look for my glasses. The other times, well, I just like seeing how things are coming along.\nThere’s a pale bowl on the shelf today that’s nearly ready. I’ll give it a little longer. I’ve got a whole afternoon ahead of me, and there’s a fresh lump of clay waiting down by the wheel.", "alt": "Behind the potter at the wheel, pale bowls rest on wooden shelves by a window.", "image": "img/illu_08.jpg", "time": 62}, {"title": "The First Firing", "look": "Look for the raised lid beside the potter.", "script": "I wait for the kiln to cool. The bowl comes out pale and hard, and I cradle it as carefully as I held that first lump of clay.\nI used to make a whole list of things to do while I waited. Sweep the floor. Sort the brushes. Take the flowers out and put fresh water in the pitcher. I’d get to the bottom of the list and still have hours to go.\nNow I take my time over breakfast. When the kiln is cool and I lift that big lid, I get to meet each piece all over again. This one has a little ridge under the rim. I know just where it came from.", "alt": "The potter holds a plain bowl in both hands. More bowls sit inside an open kiln.", "image": "img/illu_09.jpg", "time": 64}, {"title": "A Pour of Glaze", "look": "Look for the longest drip below the rim.", "script": "I pour into the middle and tilt the bowl. A little glaze slips over the rim. There it goes, halfway down the outside before I can blink.\nMy pitcher has a good handle, wide enough to fit three fingers through. I’ve poured from it so many times there’s a little patch on the side where the shine has worn away. I can find it with my thumb without looking.\nI tip the bowl again, and the pale glaze rolls around the inside. The color looks so quiet in this light. You’d hardly guess how blue it can get in the kiln. I set it down beside the sponge and take a look at that drip.", "alt": "A pale blue stream runs from a pitcher into a bowl and drips over the rim.", "image": "img/illu_10.jpg", "time": 64}, {"title": "Blue Out of the Kiln", "look": "Look for the window reflected in the glaze.", "script": "The glaze went on pale. Now I can see the whole window in a patch of blue no bigger than a postage stamp.\nI turn the bowl a little, and the window goes with it. There’s the bright square of sky, and there’s the dark line down the middle. I hold the bowl still and watch a white cloud move across the bottom.\nIt took another trip through the kiln to bring out this color. Near the rim it’s almost green, and farther down it reminds me of the deep end of the pool where I learned to swim. I think I’ll stand here with it a minute longer, just to see where that cloud goes.", "alt": "Below scenes of the wheel and kiln, a pair of hands holds a glossy blue bowl between daisies and apples.", "image": "img/illu_11.jpg", "time": 64}, {"title": "On the Stand", "look": "Look for the little feet under the stand.", "script": "I tried the bowl on a high shelf first. Then I found this low wooden stand. Now someone sitting down can see the blue inside.\nI set a couple of books on one side and a pitcher of daisies on the other. That’s my idea of a good spot to spend a little time. You can pull up a chair if you like. I’ll move the books over.\nI’ve been thinking about what belongs in this bowl. A few ripe peaches would be lovely. But today, with the light coming in across the table, I think I’ll leave it empty. From where I’m sitting, I can see the window in it again.", "alt": "A blue bowl on a low wooden stand beside two books and a pitcher of daisies. Scenes above show how the bowl was made.", "image": "img/illu_12.jpg", "time": 62}];
+const $=id=>document.getElementById(id), pad=n=>String(n).padStart(2,'0');
+const seek=$('seek'),key='wren.pic.vol05.v1';
+const state={opened:false,current:1,places:Array(12).fill(0),done:Array(12).fill(false)};
+const available=n=>n>=1&&n<=12&&(n<=2||state.opened);
+try{
+ const a=JSON.parse(localStorage.getItem(key));
+ if(a&&typeof a==='object'){
+  state.opened=a.opened===true;
+  if(Number.isInteger(a.current)&&available(a.current))state.current=a.current;
+  state.places=state.places.map((v,i)=>available(i+1)&&Number.isFinite(a.places?.[i])&&a.places[i]>=0&&a.places[i]<600?a.places[i]:0);
+  state.done=state.done.map((v,i)=>available(i+1)&&a.done?.[i]===true);
+ }
+}catch{$('warning').hidden=false}
+function save(){try{localStorage.setItem(key,JSON.stringify(state))}catch{$('warning').hidden=false}}
+let pending=0,cycle=0,last=-1;
+const cards=[];
+function text(id,s){$(id).textContent=s}
+function go(id,block='start'){$(id).focus();$(id).scrollIntoView({block})}
+function show(){ $('toggle').focus(); $('now').scrollIntoView({block:'start'}) }
+function scriptFor(t){
+ return t.script.split(/\n+/).map(line=>{const p=document.createElement('p');p.textContent=line;return p})
+}
+tracks.forEach((t,i)=>{
+ const n=i+1, li=document.createElement('li');
+ li.className='track';
+ li.innerHTML='<button class="pick" type="button"><span class="thumb"><img alt=""></span><span class="side"><span class="page">Track '+pad(n)+'</span><span class="trackTitle"></span><span class="state"></span></span></button><details hidden><summary>Read along</summary><div class="script"></div></details>';
+ const b=li.querySelector('button'), details=li.querySelector('details');
+ li.querySelector('img').src=t.image;
+ li.querySelector('.trackTitle').textContent=t.title;
+ b.addEventListener('click',()=>choose(n,true));
+ details.querySelector('summary').setAttribute('aria-label','Read along with track '+pad(n)+', '+t.title);
+ details.addEventListener('toggle',()=>{
+  if(details.open){for(const c of cards)if(c.details!==details)c.details.open=false;details.scrollIntoView({block:'nearest'})}
+ });
+ const line=document.createElement('p');line.className='line';line.textContent=t.look;
+ li.querySelector('.script').append(...scriptFor(t),line);
+ $('trackList').append(li);
+ cards.push({b,details,label:li.querySelector('.state')})
+});
+function refresh(){
+ const k=state.current, count=state.done.filter(Boolean).length;
+ $('prev').disabled=k===1;$('next').disabled=k===12;
+ $('bonus').hidden=state.opened;
+ $('meter').value=count;
+ text('count',count+' of 12 heard');
+ $('finish').hidden=count<12;
+ cards.forEach(({b,details,label},i)=>{
+  const n=i+1,locked=!available(n),selected=k===n;
+  const status=locked?'Locked':selected&&!audio.paused?'Playing':state.done[i]?'Heard':state.places[i]>.5?'Paused':selected?'Selected':n<=2?'Free':'Open';
+  const icon=locked?'lock':status==='Playing'?'play':status==='Heard'?'check':'';
+  b.dataset.locked=String(locked);
+  b.setAttribute('aria-current',String(selected));
+  b.setAttribute('aria-label','Track '+pad(n)+', '+tracks[i].title+', '+status+(locked?'. Enter your book code to listen.':''));
+  label.innerHTML=icon?'<svg aria-hidden="true"><use href="#'+icon+'"/></svg>':'';
+  label.append(status);details.hidden=locked;
+ });
+}
+function setLabel(label){
+ const playing=!audio.paused;
+ text('status',label);
+ text('toggleText',playing?'Pause':audio.ended?'Replay':'Play');
+ $('symbol').setAttribute('href',playing?'#pause':'#play');
+ refresh()
+}
+const time=s=>Math.floor(s/60)+':'+pad(Math.floor(s%60));
+function clock(){
+ const d=Number.isFinite(audio.duration)?audio.duration:0,s=audio.readyState?audio.currentTime:state.places[state.current-1];
+ seek.disabled=!d;seek.max=Math.ceil(d)||100;seek.value=Math.floor(s);
+ text('elapsed',time(s));text('left',d?time(Math.ceil(Math.max(0,d-s)))+' left':'');
+ seek.setAttribute('aria-valuetext',time(s)+(d?' of '+time(Math.ceil(d)):''))
+}
+function remember(force=false){
+ if(!audio.readyState||audio.ended)return;
+ state.places[state.current-1]=audio.currentTime;
+ let second=Math.floor(audio.currentTime);
+ if(force||last!==second){last=second;save()}
+}
+function read(open){
+ $('reading').hidden=!open;$('readButton').setAttribute('aria-expanded',String(open));
+ text('readButton',open?'Hide text':'Read along')
+}
+function problem(message){text('error',message);read(true);setLabel('Read along')}
+const synth=window.speechSynthesis,voiceFor=()=>synth?.getVoices().filter(v=>v.localService&&/^en(?:-|_|$)/i.test(v.lang)).sort((a,b)=>Number(b.lang==='en-US')-Number(a.lang==='en-US'))[0];
+if(synth)synth.getVoices();
+class PottersVoice extends EventTarget{
+ constructor(){
+  super();
+  this.paused=true;this.ended=false;this.readyState=0;this.duration=0;
+  this.pos=0;this.ticket=0;this.words=[];this.timer=0;this.wait=0;this.active=null;
+ }
+ emit(name){this.dispatchEvent(new Event(name))}
+ stop(){
+  this.ticket++;
+  clearInterval(this.timer);clearTimeout(this.wait);
+  if(this.active&&synth)synth.cancel();
+  this.active=null
+ }
+ load(t,at){
+  this.stop();this.words=t.script.trim().split(/\s+/);this.duration=t.time;
+  this.readyState=1;this.pos=at<this.duration-.2?at:0;
+  this.ended=false;this.paused=true
+ }
+ get currentTime(){return this.pos}
+ set currentTime(at){
+  const wasPlaying=!this.paused;this.stop();this.paused=true;
+  this.ended=false;this.pos=Math.min(this.duration-.1,Math.max(0,at));
+  this.emit('timeupdate');if(wasPlaying)this.play()
+ }
+ pause(){
+  if(this.paused)return;
+  this.stop();this.paused=true;this.emit('pause')
+ }
+ fail(){
+  this.stop();this.paused=true;this.emit('error')
+ }
+ async play(){
+  if(!this.paused)return;
+  this.stop();this.ended=false;this.paused=false;
+  if(!synth||!window.SpeechSynthesisUtterance){this.fail();return}
+  const ticket=this.ticket;
+  let voice=voiceFor();
+  if(!voice){
+   for(let i=0;i<4&&!voice;i++){
+    await new Promise(r=>setTimeout(r,100));
+    if(this.ticket!==ticket)return;voice=voiceFor()
+   }
+  }
+  if(!voice){this.fail();return}
+  const n=this.words.length;
+  let first=Math.min(n-1,Math.floor(n*this.pos/this.duration));
+  const speak=()=>{
+   if(ticket!==this.ticket)return;
+   if(first===n){
+    this.stop();this.pos=this.duration;this.ended=true;this.paused=true;
+    this.emit('ended');return
+   }
+   let end=first;
+   do{end++}while(end<n&&!/[.!?][”’"']?$/.test(this.words[end-1])&&end-first<28);
+   const line=this.words.slice(first,end).join(' ');
+   const unit=new SpeechSynthesisUtterance(line);
+   this.active=unit;unit.voice=voice;unit.lang=voice.lang;unit.rate=.78;unit.pitch=1;
+   const valid=()=>ticket===this.ticket&&this.active===unit;
+   const from=first*this.duration/n,until=end*this.duration/n;
+   const advance=at=>{
+    if(!valid())return;
+    this.pos=Math.max(this.pos,Math.min(until-.08,at));
+    this.emit('timeupdate')
+   };
+   unit.onstart=()=>{
+    if(!valid())return;
+    clearTimeout(this.wait);
+    const start=performance.now();
+    this.timer=setInterval(()=>advance(from+(performance.now()-start)/1000),250);
+    this.emit('playing')
+   };
+   unit.onboundary=ev=>{
+    if(valid()&&ev.charIndex>=0){
+     const offset=(line.slice(0,ev.charIndex).match(/\s+/g)||[]).length;
+     advance((first+offset)*this.duration/n)
+    }
+   };
+   unit.onerror=()=>{if(valid())this.fail()};
+   unit.onend=()=>{
+    if(!valid())return;
+    this.active=null;clearInterval(this.timer);clearTimeout(this.wait);
+    this.pos=until;first=end;speak()
+   };
+   this.wait=setTimeout(()=>{if(valid())this.fail()},6000);
+   try{synth.speak(unit)}catch{this.fail()}
+  };
+  speak()
+ }
+}
+const audio=new PottersVoice();
+function prepare(t,at){audio.load(t,at)}
+
+function choose(n,jump=false,first=false){
+ if(n<1||n>12)return;
+ if(!available(n)){
+  pending=n;
+  audio.pause();remember(true);
+  text('alert','');$('code').removeAttribute('aria-invalid');
+  text('offer','Track '+pad(n)+' is locked. Enter your book code to open all 12 tracks.');
+  go('code','center');return
+ }
+ pending=0;
+ if(!first&&n===state.current){if(jump)show();return}
+ if(!first){audio.pause();remember(true)}
+ cycle++;state.current=n;last=-1;
+ const t=tracks[n-1];
+ $('art').src=t.image;$('art').alt=t.alt;
+ $('picture').setAttribute('aria-label','Enlarge picture. '+t.alt);
+ text('title',t.title);text('cue',t.look);
+ text('number','Track '+pad(n)+(n<=2?' · Free':''));
+ text('bookPage','Book page '+(11+4*(n-1)));
+ const heading=document.createElement('h2');heading.textContent=t.title;
+ $('spoken').replaceChildren(heading,...scriptFor(t));
+ read(false);text('error','');
+ prepare(t,state.places[n-1]);clock();setLabel(state.places[n-1]>.5?'Paused':'Ready');save();
+ if(jump)show();else if(!first&&(n===1||n===12))$('toggle').focus()
+}
+audio.addEventListener('timeupdate',()=>{clock();remember()});
+audio.addEventListener('playing',()=>{text('error','');setLabel('Playing')});
+audio.addEventListener('pause',()=>{if(audio.paused&&!audio.ended&&audio.readyState){remember(true);setLabel('Paused')}});
+audio.addEventListener('ended',()=>{
+ if(!audio.ended)return;
+ state.done[state.current-1]=true;state.places[state.current-1]=0;
+ save();clock();setLabel('Finished')
+});
+audio.addEventListener('error',()=>problem('Audio is unavailable here. You can read the story below.'));
+seek.addEventListener('input',()=>{
+ if(!audio.readyState)return;
+ audio.currentTime=Math.min(Number(seek.value),Math.max(0,audio.duration-.1));
+ remember(true);clock();if(audio.paused)setLabel('Paused')
+});
+$('toggle').addEventListener('click',()=>{
+ if(!audio.paused){audio.pause();return}
+ const token=cycle;
+ if(audio.ended)audio.currentTime=0;
+ audio.play().catch(err=>{if(token===cycle&&err.name!=='AbortError')problem('Try Play again or read the story below.')})
+});
+$('readButton').addEventListener('click',()=>read($('reading').hidden));
+$('prev').addEventListener('click',()=>choose(state.current-1));
+$('next').addEventListener('click',()=>choose(state.current+1));
+$('choose').addEventListener('click',()=>go('listHeading'));
+$('revisit').addEventListener('click',()=>go('listHeading'));
+$('back').addEventListener('click',show);
+$('picture').addEventListener('click',()=>{
+ text('bigTitle',$('title').textContent);
+ $('bigArt').src=tracks[state.current-1].image;$('bigArt').alt=$('art').alt;
+ $('viewer').showModal()
+});
+$('close').addEventListener('click',()=>$('viewer').close());
+function unlock(){
+ const field=$('code');
+ if(state.opened)return;
+ if(field.value!=='3060'){
+  field.setAttribute('aria-invalid','true');
+  text('alert','That code doesn’t match. Check the four digits on page 99.');
+  field.focus();field.select();return
+ }
+ state.opened=true;field.value='';text('alert','');field.removeAttribute('aria-invalid');
+ refresh();save();text('news','All 12 tracks are open.');
+ if(pending)choose(pending,true);else go('listHeading')
+}
+$('code').addEventListener('input',()=>{text('alert','');$('code').removeAttribute('aria-invalid')});
+$('code').addEventListener('keydown',ev=>{if(ev.key==='Enter')unlock()});
+$('unlock').addEventListener('click',unlock);
+window.addEventListener('pagehide',()=>{audio.pause();remember(true);save()});
+choose(state.current,false,true);
+if(state.opened)text('news','All 12 tracks are open.')
+})();
+</script>
+</body>
+</html>
